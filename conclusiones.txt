@@ -1,0 +1,165 @@
+================================================================================
+                    CONCLUSIONES Y HALLAZGOS DEL EJERCICIO
+                    QA Challenge - API Testing con Karate Framework
+================================================================================
+
+FECHA: Diciembre 2024
+AUTOR: Kevin Donoso
+
+================================================================================
+1. OBJETIVO DEL EJERCICIO
+================================================================================
+
+Realizar pruebas automatizadas de la API REST de PetStore utilizando Karate
+Framework, cubriendo los siguientes casos:
+
+  [✓] Añadir una mascota a la tienda
+  [✓] Consultar la mascota ingresada previamente (Búsqueda por ID)
+  [✓] Actualizar el nombre de la mascota y el estatus a "sold"
+  [✓] Consultar la mascota modificada por estatus (Búsqueda por estatus)
+
+================================================================================
+2. RESULTADO DE LA EJECUCION
+================================================================================
+
+Estado: EXITOSO (BUILD SUCCESSFUL)
+Tests ejecutados: 4
+Tests pasados: 4
+Tests fallidos: 0
+Tiempo de ejecución: ~10 segundos
+
+================================================================================
+3. FRAMEWORK Y HERRAMIENTAS UTILIZADAS
+================================================================================
+
+Framework: Karate 1.4.1
+
+Elegí Karate Framework porque:
+
+- Sintaxis Gherkin nativa para pruebas de API
+- No requiere código Java para los tests (solo para el Runner)
+- Validaciones JSON potentes con markers (#notnull, #array, #string, etc.)
+- Generación automática de reportes
+- Soporte nativo para datos parametrizados desde JSON/CSV
+- Integración con JUnit 5
+
+================================================================================
+4. HALLAZGOS TECNICOS
+================================================================================
+
+4.1 API PETSTORE
+----------------
+La API de PetStore (https://petstore.swagger.io/v2) es una API REST pública
+que permite realizar operaciones CRUD sobre mascotas, órdenes y usuarios.
+
+Características observadas:
+- Responde en formato JSON
+- Soporta los métodos HTTP: GET, POST, PUT, DELETE
+- Retorna códigos de estado HTTP estándar (200, 404, etc.)
+- No requiere autenticación para operaciones básicas
+
+4.2 ENDPOINTS PROBADOS
+----------------------
+| Método | Endpoint           | Función                    | Status |
+|--------|--------------------|-----------------------------|--------|
+| POST   | /pet               | Crear nueva mascota         | 200    |
+| GET    | /pet/{petId}       | Obtener mascota por ID      | 200    |
+| PUT    | /pet               | Actualizar mascota          | 200    |
+| GET    | /pet/findByStatus  | Buscar por estatus          | 200    |
+
+4.3 VALIDACIONES IMPLEMENTADAS
+------------------------------
+- Validación de código de estado HTTP (status 200)
+- Validación de campos con markers de Karate:
+  * #notnull - Campo no nulo
+  * #string - Campo tipo string
+  * #array - Campo tipo array
+  * #number - Campo tipo número
+- Validación de valores específicos (nombre, estatus)
+- Validación de estructura de respuesta
+
+================================================================================
+5. DIFICULTADES ENCONTRADAS Y SOLUCIONES
+================================================================================
+
+PROBLEMA 1: Ubicación de archivos .feature
+- Descripción: Karate no encontraba los archivos .feature
+- Causa: Los archivos estaban en src/test/resources en lugar de src/test/java
+- Solución: Mover los .feature junto al Runner en src/test/java/petstore/
+
+PROBLEMA 2: Interpolación de variables en JSON
+- Descripción: Error al usar #() con comillas
+- Causa: Sintaxis incorrecta "#(variable)" en lugar de #(variable)
+- Solución: Quitar las comillas alrededor de #() en el JSON del request
+
+PROBLEMA 3: Configuración de karate-config.js
+- Descripción: No se cargaba la configuración
+- Causa: El archivo estaba dentro del paquete petstore
+- Solución: Mover karate-config.js a src/test/java/ (raíz)
+
+================================================================================
+6. DATOS PARAMETRIZADOS
+================================================================================
+
+Los datos de prueba se parametrizaron usando un archivo JSON externo:
+
+Ubicación: src/test/java/petstore/data/pets.json
+
+Datos parametrizados:
+- petId: 12345
+- petName: "Firulais"
+- petNameUpdated: "Firulais Updated"
+- statusAvailable: "available"
+- statusSold: "sold"
+- category: { id: 1, name: "Dogs" }
+- tag: { id: 1, name: "friendly" }
+
+Uso en el feature:
+  * def testData = read('data/pets.json')
+  * def petId = testData.petId
+
+================================================================================
+7. REPORTES GENERADOS
+================================================================================
+
+Se generan dos tipos de reportes:
+
+1. Reporte Karate HTML
+   Ubicación: target/karate-reports/karate-summary.html
+   Contenido: Resumen de features, escenarios, tiempo de ejecución
+
+2. Reporte Cucumber HTML
+   Ubicación: target/cucumber-html-reports/overview-features.html
+   Contenido: Reporte detallado estilo Cucumber con gráficos
+
+================================================================================
+8. TECNOLOGIAS Y VERSIONES
+================================================================================
+
+| Tecnología           | Versión  |
+|----------------------|----------|
+| Java                 | 17       |
+| Gradle               | 7.6.1    |
+| Karate Framework     | 1.4.1    |
+| JUnit                | 5        |
+| Cucumber Reporting   | 5.7.7    |
+
+================================================================================
+9. CONCLUSION FINAL
+================================================================================
+
+El ejercicio fue completado exitosamente cumpliendo todos los requisitos:
+
+✓ Framework utilizado: Karate Framework 1.4.1
+✓ 4 casos de prueba implementados y pasando
+✓ Datos parametrizados desde archivo JSON
+✓ Reportes Cucumber HTML generados
+✓ Validaciones de respuesta implementadas
+✓ Código organizado y documentado
+
+Karate demostró ser una excelente opción para pruebas de API debido a su
+sintaxis simple, validaciones potentes y generación automática de reportes.
+
+================================================================================
+                              FIN DEL DOCUMENTO
+================================================================================
