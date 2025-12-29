@@ -1,0 +1,16 @@
+{
+  "petId": 12345,
+  "petName": "Firulais",
+  "petNameUpdated": "Firulais Updated",
+  "statusAvailable": "available",
+  "statusSold": "sold",
+  "category": {
+    "id": 1,
+    "name": "Dogs"
+  },
+  "photoUrl": "https://example.com/dog.jpg",
+  "tag": {
+    "id": 1,
+    "name": "friendly"
+  }
+}
