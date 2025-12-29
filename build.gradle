@@ -1,0 +1,52 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.qa.challenge'
+version = '1.0-SNAPSHOT'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Karate Framework
+    testImplementation 'com.intuit.karate:karate-junit5:1.4.1'
+
+    // Cucumber Reporting
+    testImplementation 'net.masterthought:cucumber-reporting:5.7.7'
+}
+
+test {
+    useJUnitPlatform()
+    systemProperty 'karate.options', System.properties.getOrDefault('karate.options', '')
+    systemProperty 'karate.env', System.properties.getOrDefault('karate.env', 'dev')
+
+    outputs.dir file("${projectDir}/target")
+
+    testLogging {
+        events 'passed', 'skipped', 'failed'
+    }
+}
+
+sourceSets {
+    test {
+        resources {
+            srcDir 'src/test/java'
+            exclude '**/*.java'
+        }
+    }
+}
+
+task karateReport(type: Copy) {
+    from "build/karate-reports"
+    into "target/karate-reports"
+}
+
+test.finalizedBy karateReport
