@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports  - Tag: @positive</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>Reqres API Tests - QA Reto Tecnico</td>
+      <td>02 Feb 2026, 18:47</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Tag Report</h2>
+  </div>
+</div>
+
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table class="stats-table">
+
+
+<thead>
+  <tr class="header dont-sort">
+      <th></th>
+    <th colspan="6">Steps</th>
+    <th colspan="3">Scenarios</th>
+    <th colspan="2">Features</th>
+  </tr>
+  <tr>
+    <th>Tag</th>
+    <th class="passed">Passed</th>
+    <th class="failed">Failed</th>
+    <th class="skipped">Skipped</th>
+    <th class="pending">Pending</th>
+    <th class="undefined">Undefined</th>
+    <th class="total">Total</th>
+
+    <th class="passed">Passed</th>
+    <th class="failed">Failed</th>
+    <th class="total">Total</th>
+
+    <th>Duration</th>
+    <th>Status</th>
+  </tr>
+</thead>
+
+
+        <tbody>
+        <tr>
+          <td class="tagname">@positive</td>
+          <td      class="passed"    >9</td>
+          <td      class="failed"    >4</td>
+          <td     class="skipped"   >12</td>
+          <td >0</td>
+          <td >0</td>
+          <td class="total">25</td>
+
+          <td >0</td>
+          <td  class="failed"    >4</td>
+          <td class="total">4</td>
+
+          <td class="duration" data-value="2320355500">2.320</td>
+          <td class="failed">Failed</td>
+        </tr>
+        </tbody>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-1 col-md-offset-10">
+      <i class="fa fa-chevron-circle-down fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('show')"></i>
+      <i class="fa fa-chevron-circle-up fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('hide')"></i>
+    </div>
+  </div>
+</div>
+
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <div class="elements">
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_1453165826.html">reqres/users.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_3629740914.html">@getUserById</a>
+       <a href="report-tag_3182320184.html">@positive</a>
+       <a href="report-tag_2178655105.html">@reqres</a>
+</div>
+
+
+  <span class="lead-duration duration">0.567</span>
+
+
+  <span data-toggle="collapse" class=" collapsable-control" data-target="#element-1">
+
+<div class="brief failed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">Consultar un usuario creado por ID</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-1" class="collapse collapsable-details  in ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsable-control" data-target="#steps-2">
+
+<div class="brief failed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-2" class="inner-level collapse collapsable-details  in ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/users', testData.userId</span>
+
+  <span class="lead-duration duration">0.002</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method GET</span>
+
+  <span class="lead-duration duration">0.549</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-3">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-3" class="collapse collapsable-details">
+        <pre>18:47:17.115 request:
+1 &gt; GET https://reqres.in/api/users/2
+1 &gt; Host: reqres.in
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:47:17.660 response time in milliseconds: 543
+1 &lt; 403
+1 &lt; Date: Mon, 02 Feb 2026 23:47:04 GMT
+1 &lt; Content-Type: text/html; charset=UTF-8
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: close
+1 &lt; accept-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+1 &lt; cf-mitigated: challenge
+1 &lt; critical-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+1 &lt; cross-origin-embedder-policy: require-corp
+1 &lt; cross-origin-opener-policy: same-origin
+1 &lt; cross-origin-resource-policy: same-origin
+1 &lt; origin-agent-cluster: ?1
+1 &lt; permissions-policy: accelerometer=(),browsing-topics=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),interest-cohort=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=()
+1 &lt; referrer-policy: same-origin
+1 &lt; server-timing: chlray;desc=&quot;9c7d924fc9d24275&quot;
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; Cache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+1 &lt; Expires: Thu, 01 Jan 1970 00:00:01 GMT
+1 &lt; Report-To: {&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https:\/\/a.nel.cloudflare.com\/report\/v4?s=k09jOzF7YgEXJiKvyw1IK9dxtgea6Hl1zJTcV7EP%2FwxpJRxWeEd06v%2FkCQYmTqkLGfEkn8IOYGqe9JOEjPctdfLtS98mDqBdCXDVL%2B8UV3LbKt2zL4Eq%2B2DxWg%3D%3D&quot;}],&quot;group&quot;:&quot;cf-nel&quot;,&quot;max_age&quot;:604800}
+1 &lt; NEL: {&quot;success_fraction&quot;:0,&quot;report_to&quot;:&quot;cf-nel&quot;,&quot;max_age&quot;:604800}
+1 &lt; Vary: Accept-Encoding
+1 &lt; Server: cloudflare
+1 &lt; CF-RAY: 9c7d924fc9d24275-ATL
+&lt;!DOCTYPE html&gt;&lt;html lang=&quot;en-US&quot;&gt;&lt;head&gt;&lt;title&gt;Just a moment...&lt;/title&gt;&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot;&gt;&lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=Edge&quot;&gt;&lt;meta name=&quot;robots&quot; content=&quot;noindex,nofollow&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,&quot;Helvetica Neue&quot;,Arial,&quot;Noto Sans&quot;,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width &lt;= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+&quot;);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}&lt;/style&gt;&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;main-wrapper&quot; role=&quot;main&quot;&gt;&lt;div class=&quot;main-content&quot;&gt;&lt;noscript&gt;&lt;div class=&quot;h2&quot;&gt;&lt;span id=&quot;challenge-error-text&quot;&gt;Enable JavaScript and cookies to continue&lt;/span&gt;&lt;/div&gt;&lt;/noscript&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c7d924fc9d24275',cH: 'stH9yv6B888OIIj_HXtBZEyFVo3M3AOKnIPXWE5O5fw-1770076024-1.2.1.1-0WPQXVBc_T1f.CIwjEMuRLDfrYfJ4rZ45cHjlZfzm9O6nPwc4rnqSEKPEQeNPqjp',cUPMDTk:&quot;\/api\/users\/2?__cf_chl_tk=cuHNr5udgKdZ0NqR177koCn4xToAhVSX.FcXxJyQ35A-1770076024-1.0.1.1-cwgm0Wvy2Uisi1_oNRzZTiG0s3zsk5moZlC5.OmdgFQ&quot;,cFPWv: 'b',cITimeS: '1770076024',cTplC:0,cTplV:5,cTplB: '0',fa:&quot;\/api\/users\/2?__cf_chl_f_tk=cuHNr5udgKdZ0NqR177koCn4xToAhVSX.FcXxJyQ35A-1770076024-1.0.1.1-cwgm0Wvy2Uisi1_oNRzZTiG0s3zsk5moZlC5.OmdgFQ&quot;,md: 'iVKMgDV72sy0vnJN6gCdJIM_QbL_pVUJpqOb9TFq2WA-1770076024-1.2.1.1-UXaSZFFhPkN33JIvlJbxyFYZ7RSyKiboI3EOjRDSoQ__32rQRfYSg80wTdTRFU7ge1_wnsRI6CTDyLyO245Y83xs3QrDE4XM9i2JBRzYNeNoabyZ_tWfhmnh6PFhuGiNvZRCywYAhwZ76uGc7pLYjRXZvXSJM8rBbGTw9yKXN4dIV9p.tjXR.ZKTzf4LjW2r5bReWAN0ZEuH2L_3puSFrpoqJtSOlhmb6RGj4zTC4qK5NqlukYLG6Ur5XJM39LzxOHqsUN.6lzk8Etluf_vLnstsk0Lbw5.1xJzimmlGTC62Dy9ub9ye6joWKf_DAAfavwHF4P8nxpsE_ydY3cVOakEwuNhBlyAa8I_5h5GzkH2MIkCAmyKphiCmnMlfenO46WqVSOjkAqeQqvEUd8kXntGL9b0LQxhagnW0l5Ec_s2W1JNDOgiscczzxe94YCeciFI_oznNfqO9UehzFt43bSunwIKBvvdLQcTvfsKRnKI_EKgx3WAH_R2KKsTcUsuDhN3qYiFnnbSeQ5wB5OZJf2SnByqXSWom4697odIVMIDjWdCUv1GugT0ejBHc7CfKDc0JVxxyjTA3Fvn58DI0CsBAYRcIhbp2dU0i.Q27saxlz_7nVBJmn3ty4rugDQXeOocK7rJ8DAffm_xJx.b_zDij_eWEJm0MwvJdoas5GFW.ANsS_rsIGv8E2tyjuueoNsBFcg8wA7FLdFMq_1O40pk5F8G8bNUDkImiBVCLjrgLfMCLBxDX6wLmVHXy4u57NZ1HT_Hu_rnp.ya5c_04D3U5ty8Iz.jKOPlXEmuGBYk.l0C7vkkqHM5FqOWk8EQ2Pkj.ykJmPIajidlkwe22KS6ShymEqV8fpibNTMTTMKMOQXjpMdTMy6Pk.vrRSR9wB0pdm4cn5cVw1IgQ8uAIoXgIVRq.f.8xprt8XaRH5QaNpxGIXqyoye1pdfuGXuZo',mdrd: '_1Wg8l4fVVBzN0fiRzQA35Z7XkRVhJ2M5JP0QijTEP4-1770076024-1.2.1.1-Cp8gHQQt6Yx1.Yv8Y08J6EG6NYJx31yAa6Y64T0Xrf.VNdF2mjkPeWHOliLHJVwJBkz8MU1xtdlwuymkPsaar7b23bLdlpSy9OVoqD31qTiydEq.OWoRFUBirWADxK6O.86G8kpREWZAPw6Kf04O1mwYpT8a29UeftgnUiW6SQXF866RyYxkYGpHX4fWYmnX_xu3fB0PwmqnBo8.jpvyFMlnLNTzzwx8540U1k5njsvBWHpvnHiG.zllDiBHMcRivjM530vhn.ZeWscTcBC32nLZ2Tu2YGUIlQHKPwcyEGR4nBZDddI2Ysuz.NmuXgpD.lZVn9ysYIeJ_CDlLKDO_OTInFu9iUhbO2RskRJH.PZrx5Hi4PtgRMIYnNcmDVOpR6dECE9sE_o4tqoBitP785iyzdxysvDe9XhNqQi3wae7aXZNtMmvwC5NZByfYP1p0gfGkvzp3Gs8.Z25W9r_eZpE3xfVSiMkvcMXsfMC2VGpJOr0Rg1YLriWXWXry6WKJXzyX2UsfhJmBzKKftCWCqLgwJBkab1TFnLP.4ArG4zJr.bEWvT5EYOyMsjny9IYoWjSvYZtSeI69ipPXr3e39YeSX4TnuvXLcCvwSjkQ6Z4kFGb3a_lUMgF_4nhUv9OYKIGlNZakr9lxBX_iTaLp9usREQ7g7ppf0GcLvtuFipSaaME.Cpr2IE6xWTgL_RR6YuRY8wpi8ILiJCWBqOypGGic31dHlZSTMpF6N9JCX2lCLDfFqdb5ILUXFOXVSetpmjaL3g3y2oiLXkhDbHclGJTbcPPmUCgDD5JmIg2gb5xpkGjifZHRdT.AAY9W.oTmurjbJGGbCY5oC34AiFQGjl8vvfSDBX9PKjGhKkH6b1ym6xKgtST8kXZ.ylp0qVibeb07UB9QDOXscGnjObATsK38GK6TDEYI8KbvgEPLrtmmA.TnmD0RmZOgTCla.rY3sc1wOsx0kdyLGW4rmVHFMTlOQIB64YiZiw2QW3ziq7Lp_zBse6kYdvit8Nne32BL4G2wsefrkgEyVjGmQrpknf3TGtGxMEySInj6XBixeb9VcqEa6kAJqw0W_tLx.NOZo2b1qc8UJCEpWhhaK_z06OezcGzeH0c0_Src3zW2u.J2ZetrkXEUcbC8wT6CFSXuyGPvxhwmvnfDG0AZIrsQldHL4bv8YeyMyoqiUQfwlcjl8M4WPmwPSfsrYlHcbdtHL1sxQIqH7mdDlsJC3oUqsdmA0tQtl3W4RTPtOMaZWSqMHI1UpCDdBdsoyEZCX.BLHJVc62LqM6TXqgIvFFQjJvFwFgCVVhQbO4fhgeWxFcMcFfYmh1TbiLtp6MJ1uL7PWSbWpWoU5sxAHrTJuDvclRGau5gVNfdQEXwxqjuZGiJsUv.zhq_4Mlz5Z_HANKKZoAOHZjXS95prR40b.xtOcxyZiuNhZUTI2qs4ExD.sUoD0sRtBbGFIAEXjpjoISYrzYznE4TkNqFb.tyt18gNbnjesBcMsxDmG.837qZV_Q2azEsV6w3qZjWFXomoF_lefJhty3rY429tBHapmF8ov_XksJrc4UFl3W_SX9uZ0ZjDJIGGvoQ2E2tlhdXCbRo_yydrd77M9x6.uv.SGQBonwO_XG8MCfRmpVy7WoKGVPXdQcSd5LnV.IifVnNkfDDSEu2Kg1DfiBUCSeaofwOpOdMuEPvhVLRCjct.SiBRTI32H3PsYEF796Bm1XAW5uxWjYgqETKNoPKHbO1j7qMM2vHEZR4ZfGVT5_HEmSqzZiz4njKnlqkUnjsWGsLwtmrO9Tiie3LPfndT0DvlPRfKg3ZpAGqXZ1Nfj1bb_0gaNYU8WAFjW0O.yASm0eQaT8ZkKH0t_wnZAPJTz7oHV1ICyH9Ywj7aqmulaeE2WtYVJKBnGsGTrN4ArVin76VON3X89smkk30AqaLvWn5XmdYhpqA3lfhF6b_k_rpu7FE2j3KFUCF36ImfE_dnOQrfa05rkeX5BPWDJ7YMahY47VK0Oa3ed6PjwFhYMV93jt0nqtixcPsFdcj5VhpS5vZ_aYJPNLrU0LNt8n..aEPlfyIpyP2uxvHjrb7miDY314KAKw.xTOF8ce8Wb5JCqeX_PAzGLXjKot06k7XMy_JjwBdq4j_cDDdTnLaNh3TH4XalctKyI9EM18TFplcSyg0PEaGapWRBnPYkLVPYuwjadzbXoncoYofH1BM6Yg0hlrXjTvSQ2u1PjFaHGS9S2qt7fAy4db5S8VWiGwx7xgvAaWzAB3GoUbQaawxTNF0mqgin4pvN9fsd8OC3mSpMNN.e04zjpzXlERro9eEsR20mzZJmRTx2CK9PgKQe1_ch0yQOmq_4WTUxRIMwMKP01r4iahitcl7Rm4AlUgDxDSbaUZrh2BhWRdVi85w35207KjVhE226tcsouFxdPgse2BOeTaMCFFuLx_xi_lVCc8Pj65e5lCIPRJDK_WR4IQYxCubtV9fWSx7GEOvTqLbvSMl4ImrbUxroEFoQNWK8ZnvR09TqnHmmZ4v3bOD6uqgxJalZY4',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c7d924fc9d24275';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,&quot;\/api\/users\/2?__cf_chl_rt_tk=cuHNr5udgKdZ0NqR177koCn4xToAhVSX.FcXxJyQ35A-1770076024-1.0.1.1-cwgm0Wvy2Uisi1_oNRzZTiG0s3zsk5moZlC5.OmdgFQ&quot;+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then failed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.015</span>
+
+</div>
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="message indention">
+      <div data-toggle="collapse" class=" collapsable-control" data-target="#msg-4">
+          <a>status</a>
+      </div>
+      <div id="msg-4" class="collapse collapsable-details  in ">
+        <pre>status code was: 403, expected: 200, response time in milliseconds: 543, url: https://reqres.in/api/users/2, response: 
+&lt;!DOCTYPE html&gt;&lt;html lang=&quot;en-US&quot;&gt;&lt;head&gt;&lt;title&gt;Just a moment...&lt;/title&gt;&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot;&gt;&lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=Edge&quot;&gt;&lt;meta name=&quot;robots&quot; content=&quot;noindex,nofollow&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,&quot;Helvetica Neue&quot;,Arial,&quot;Noto Sans&quot;,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width &lt;= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+&quot;);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}&lt;/style&gt;&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;main-wrapper&quot; role=&quot;main&quot;&gt;&lt;div class=&quot;main-content&quot;&gt;&lt;noscript&gt;&lt;div class=&quot;h2&quot;&gt;&lt;span id=&quot;challenge-error-text&quot;&gt;Enable JavaScript and cookies to continue&lt;/span&gt;&lt;/div&gt;&lt;/noscript&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c7d924fc9d24275',cH: 'stH9yv6B888OIIj_HXtBZEyFVo3M3AOKnIPXWE5O5fw-1770076024-1.2.1.1-0WPQXVBc_T1f.CIwjEMuRLDfrYfJ4rZ45cHjlZfzm9O6nPwc4rnqSEKPEQeNPqjp',cUPMDTk:&quot;\/api\/users\/2?__cf_chl_tk=cuHNr5udgKdZ0NqR177koCn4xToAhVSX.FcXxJyQ35A-1770076024-1.0.1.1-cwgm0Wvy2Uisi1_oNRzZTiG0s3zsk5moZlC5.OmdgFQ&quot;,cFPWv: 'b',cITimeS: '1770076024',cTplC:0,cTplV:5,cTplB: '0',fa:&quot;\/api\/users\/2?__cf_chl_f_tk=cuHNr5udgKdZ0NqR177koCn4xToAhVSX.FcXxJyQ35A-1770076024-1.0.1.1-cwgm0Wvy2Uisi1_oNRzZTiG0s3zsk5moZlC5.OmdgFQ&quot;,md: 'iVKMgDV72sy0vnJN6gCdJIM_QbL_pVUJpqOb9TFq2WA-1770076024-1.2.1.1-UXaSZFFhPkN33JIvlJbxyFYZ7RSyKiboI3EOjRDSoQ__32rQRfYSg80wTdTRFU7ge1_wnsRI6CTDyLyO245Y83xs3QrDE4XM9i2JBRzYNeNoabyZ_tWfhmnh6PFhuGiNvZRCywYAhwZ76uGc7pLYjRXZvXSJM8rBbGTw9yKXN4dIV9p.tjXR.ZKTzf4LjW2r5bReWAN0ZEuH2L_3puSFrpoqJtSOlhmb6RGj4zTC4qK5NqlukYLG6Ur5XJM39LzxOHqsUN.6lzk8Etluf_vLnstsk0Lbw5.1xJzimmlGTC62Dy9ub9ye6joWKf_DAAfavwHF4P8nxpsE_ydY3cVOakEwuNhBlyAa8I_5h5GzkH2MIkCAmyKphiCmnMlfenO46WqVSOjkAqeQqvEUd8kXntGL9b0LQxhagnW0l5Ec_s2W1JNDOgiscczzxe94YCeciFI_oznNfqO9UehzFt43bSunwIKBvvdLQcTvfsKRnKI_EKgx3WAH_R2KKsTcUsuDhN3qYiFnnbSeQ5wB5OZJf2SnByqXSWom4697odIVMIDjWdCUv1GugT0ejBHc7CfKDc0JVxxyjTA3Fvn58DI0CsBAYRcIhbp2dU0i.Q27saxlz_7nVBJmn3ty4rugDQXeOocK7rJ8DAffm_xJx.b_zDij_eWEJm0MwvJdoas5GFW.ANsS_rsIGv8E2tyjuueoNsBFcg8wA7FLdFMq_1O40pk5F8G8bNUDkImiBVCLjrgLfMCLBxDX6wLmVHXy4u57NZ1HT_Hu_rnp.ya5c_04D3U5ty8Iz.jKOPlXEmuGBYk.l0C7vkkqHM5FqOWk8EQ2Pkj.ykJmPIajidlkwe22KS6ShymEqV8fpibNTMTTMKMOQXjpMdTMy6Pk.vrRSR9wB0pdm4cn5cVw1IgQ8uAIoXgIVRq.f.8xprt8XaRH5QaNpxGIXqyoye1pdfuGXuZo',mdrd: '_1Wg8l4fVVBzN0fiRzQA35Z7XkRVhJ2M5JP0QijTEP4-1770076024-1.2.1.1-Cp8gHQQt6Yx1.Yv8Y08J6EG6NYJx31yAa6Y64T0Xrf.VNdF2mjkPeWHOliLHJVwJBkz8MU1xtdlwuymkPsaar7b23bLdlpSy9OVoqD31qTiydEq.OWoRFUBirWADxK6O.86G8kpREWZAPw6Kf04O1mwYpT8a29UeftgnUiW6SQXF866RyYxkYGpHX4fWYmnX_xu3fB0PwmqnBo8.jpvyFMlnLNTzzwx8540U1k5njsvBWHpvnHiG.zllDiBHMcRivjM530vhn.ZeWscTcBC32nLZ2Tu2YGUIlQHKPwcyEGR4nBZDddI2Ysuz.NmuXgpD.lZVn9ysYIeJ_CDlLKDO_OTInFu9iUhbO2RskRJH.PZrx5Hi4PtgRMIYnNcmDVOpR6dECE9sE_o4tqoBitP785iyzdxysvDe9XhNqQi3wae7aXZNtMmvwC5NZByfYP1p0gfGkvzp3Gs8.Z25W9r_eZpE3xfVSiMkvcMXsfMC2VGpJOr0Rg1YLriWXWXry6WKJXzyX2UsfhJmBzKKftCWCqLgwJBkab1TFnLP.4ArG4zJr.bEWvT5EYOyMsjny9IYoWjSvYZtSeI69ipPXr3e39YeSX4TnuvXLcCvwSjkQ6Z4kFGb3a_lUMgF_4nhUv9OYKIGlNZakr9lxBX_iTaLp9usREQ7g7ppf0GcLvtuFipSaaME.Cpr2IE6xWTgL_RR6YuRY8wpi8ILiJCWBqOypGGic31dHlZSTMpF6N9JCX2lCLDfFqdb5ILUXFOXVSetpmjaL3g3y2oiLXkhDbHclGJTbcPPmUCgDD5JmIg2gb5xpkGjifZHRdT.AAY9W.oTmurjbJGGbCY5oC34AiFQGjl8vvfSDBX9PKjGhKkH6b1ym6xKgtST8kXZ.ylp0qVibeb07UB9QDOXscGnjObATsK38GK6TDEYI8KbvgEPLrtmmA.TnmD0RmZOgTCla.rY3sc1wOsx0kdyLGW4rmVHFMTlOQIB64YiZiw2QW3ziq7Lp_zBse6kYdvit8Nne32BL4G2wsefrkgEyVjGmQrpknf3TGtGxMEySInj6XBixeb9VcqEa6kAJqw0W_tLx.NOZo2b1qc8UJCEpWhhaK_z06OezcGzeH0c0_Src3zW2u.J2ZetrkXEUcbC8wT6CFSXuyGPvxhwmvnfDG0AZIrsQldHL4bv8YeyMyoqiUQfwlcjl8M4WPmwPSfsrYlHcbdtHL1sxQIqH7mdDlsJC3oUqsdmA0tQtl3W4RTPtOMaZWSqMHI1UpCDdBdsoyEZCX.BLHJVc62LqM6TXqgIvFFQjJvFwFgCVVhQbO4fhgeWxFcMcFfYmh1TbiLtp6MJ1uL7PWSbWpWoU5sxAHrTJuDvclRGau5gVNfdQEXwxqjuZGiJsUv.zhq_4Mlz5Z_HANKKZoAOHZjXS95prR40b.xtOcxyZiuNhZUTI2qs4ExD.sUoD0sRtBbGFIAEXjpjoISYrzYznE4TkNqFb.tyt18gNbnjesBcMsxDmG.837qZV_Q2azEsV6w3qZjWFXomoF_lefJhty3rY429tBHapmF8ov_XksJrc4UFl3W_SX9uZ0ZjDJIGGvoQ2E2tlhdXCbRo_yydrd77M9x6.uv.SGQBonwO_XG8MCfRmpVy7WoKGVPXdQcSd5LnV.IifVnNkfDDSEu2Kg1DfiBUCSeaofwOpOdMuEPvhVLRCjct.SiBRTI32H3PsYEF796Bm1XAW5uxWjYgqETKNoPKHbO1j7qMM2vHEZR4ZfGVT5_HEmSqzZiz4njKnlqkUnjsWGsLwtmrO9Tiie3LPfndT0DvlPRfKg3ZpAGqXZ1Nfj1bb_0gaNYU8WAFjW0O.yASm0eQaT8ZkKH0t_wnZAPJTz7oHV1ICyH9Ywj7aqmulaeE2WtYVJKBnGsGTrN4ArVin76VON3X89smkk30AqaLvWn5XmdYhpqA3lfhF6b_k_rpu7FE2j3KFUCF36ImfE_dnOQrfa05rkeX5BPWDJ7YMahY47VK0Oa3ed6PjwFhYMV93jt0nqtixcPsFdcj5VhpS5vZ_aYJPNLrU0LNt8n..aEPlfyIpyP2uxvHjrb7miDY314KAKw.xTOF8ce8Wb5JCqeX_PAzGLXjKot06k7XMy_JjwBdq4j_cDDdTnLaNh3TH4XalctKyI9EM18TFplcSyg0PEaGapWRBnPYkLVPYuwjadzbXoncoYofH1BM6Yg0hlrXjTvSQ2u1PjFaHGS9S2qt7fAy4db5S8VWiGwx7xgvAaWzAB3GoUbQaawxTNF0mqgin4pvN9fsd8OC3mSpMNN.e04zjpzXlERro9eEsR20mzZJmRTx2CK9PgKQe1_ch0yQOmq_4WTUxRIMwMKP01r4iahitcl7Rm4AlUgDxDSbaUZrh2BhWRdVi85w35207KjVhE226tcsouFxdPgse2BOeTaMCFFuLx_xi_lVCc8Pj65e5lCIPRJDK_WR4IQYxCubtV9fWSx7GEOvTqLbvSMl4ImrbUxroEFoQNWK8ZnvR09TqnHmmZ4v3bOD6uqgxJalZY4',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c7d924fc9d24275';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,&quot;\/api\/users\/2?__cf_chl_rt_tk=cuHNr5udgKdZ0NqR177koCn4xToAhVSX.FcXxJyQ35A-1770076024-1.0.1.1-cwgm0Wvy2Uisi1_oNRzZTiG0s3zsk5moZlC5.OmdgFQ&quot;+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+classpath:reqres/users.feature:11</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-5">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-5" class="collapse collapsable-details">
+        <pre>18:47:17.679 classpath:reqres/users.feature:11
+Then status 200
+status code was: 403, expected: 200, response time in milliseconds: 543, url: https://reqres.in/api/users/2, response: 
+&lt;!DOCTYPE html&gt;&lt;html lang=&quot;en-US&quot;&gt;&lt;head&gt;&lt;title&gt;Just a moment...&lt;/title&gt;&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot;&gt;&lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=Edge&quot;&gt;&lt;meta name=&quot;robots&quot; content=&quot;noindex,nofollow&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,&quot;Helvetica Neue&quot;,Arial,&quot;Noto Sans&quot;,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width &lt;= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+&quot;);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}&lt;/style&gt;&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;main-wrapper&quot; role=&quot;main&quot;&gt;&lt;div class=&quot;main-content&quot;&gt;&lt;noscript&gt;&lt;div class=&quot;h2&quot;&gt;&lt;span id=&quot;challenge-error-text&quot;&gt;Enable JavaScript and cookies to continue&lt;/span&gt;&lt;/div&gt;&lt;/noscript&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c7d924fc9d24275',cH: 'stH9yv6B888OIIj_HXtBZEyFVo3M3AOKnIPXWE5O5fw-1770076024-1.2.1.1-0WPQXVBc_T1f.CIwjEMuRLDfrYfJ4rZ45cHjlZfzm9O6nPwc4rnqSEKPEQeNPqjp',cUPMDTk:&quot;\/api\/users\/2?__cf_chl_tk=cuHNr5udgKdZ0NqR177koCn4xToAhVSX.FcXxJyQ35A-1770076024-1.0.1.1-cwgm0Wvy2Uisi1_oNRzZTiG0s3zsk5moZlC5.OmdgFQ&quot;,cFPWv: 'b',cITimeS: '1770076024',cTplC:0,cTplV:5,cTplB: '0',fa:&quot;\/api\/users\/2?__cf_chl_f_tk=cuHNr5udgKdZ0NqR177koCn4xToAhVSX.FcXxJyQ35A-1770076024-1.0.1.1-cwgm0Wvy2Uisi1_oNRzZTiG0s3zsk5moZlC5.OmdgFQ&quot;,md: 'iVKMgDV72sy0vnJN6gCdJIM_QbL_pVUJpqOb9TFq2WA-1770076024-1.2.1.1-UXaSZFFhPkN33JIvlJbxyFYZ7RSyKiboI3EOjRDSoQ__32rQRfYSg80wTdTRFU7ge1_wnsRI6CTDyLyO245Y83xs3QrDE4XM9i2JBRzYNeNoabyZ_tWfhmnh6PFhuGiNvZRCywYAhwZ76uGc7pLYjRXZvXSJM8rBbGTw9yKXN4dIV9p.tjXR.ZKTzf4LjW2r5bReWAN0ZEuH2L_3puSFrpoqJtSOlhmb6RGj4zTC4qK5NqlukYLG6Ur5XJM39LzxOHqsUN.6lzk8Etluf_vLnstsk0Lbw5.1xJzimmlGTC62Dy9ub9ye6joWKf_DAAfavwHF4P8nxpsE_ydY3cVOakEwuNhBlyAa8I_5h5GzkH2MIkCAmyKphiCmnMlfenO46WqVSOjkAqeQqvEUd8kXntGL9b0LQxhagnW0l5Ec_s2W1JNDOgiscczzxe94YCeciFI_oznNfqO9UehzFt43bSunwIKBvvdLQcTvfsKRnKI_EKgx3WAH_R2KKsTcUsuDhN3qYiFnnbSeQ5wB5OZJf2SnByqXSWom4697odIVMIDjWdCUv1GugT0ejBHc7CfKDc0JVxxyjTA3Fvn58DI0CsBAYRcIhbp2dU0i.Q27saxlz_7nVBJmn3ty4rugDQXeOocK7rJ8DAffm_xJx.b_zDij_eWEJm0MwvJdoas5GFW.ANsS_rsIGv8E2tyjuueoNsBFcg8wA7FLdFMq_1O40pk5F8G8bNUDkImiBVCLjrgLfMCLBxDX6wLmVHXy4u57NZ1HT_Hu_rnp.ya5c_04D3U5ty8Iz.jKOPlXEmuGBYk.l0C7vkkqHM5FqOWk8EQ2Pkj.ykJmPIajidlkwe22KS6ShymEqV8fpibNTMTTMKMOQXjpMdTMy6Pk.vrRSR9wB0pdm4cn5cVw1IgQ8uAIoXgIVRq.f.8xprt8XaRH5QaNpxGIXqyoye1pdfuGXuZo',mdrd: '_1Wg8l4fVVBzN0fiRzQA35Z7XkRVhJ2M5JP0QijTEP4-1770076024-1.2.1.1-Cp8gHQQt6Yx1.Yv8Y08J6EG6NYJx31yAa6Y64T0Xrf.VNdF2mjkPeWHOliLHJVwJBkz8MU1xtdlwuymkPsaar7b23bLdlpSy9OVoqD31qTiydEq.OWoRFUBirWADxK6O.86G8kpREWZAPw6Kf04O1mwYpT8a29UeftgnUiW6SQXF866RyYxkYGpHX4fWYmnX_xu3fB0PwmqnBo8.jpvyFMlnLNTzzwx8540U1k5njsvBWHpvnHiG.zllDiBHMcRivjM530vhn.ZeWscTcBC32nLZ2Tu2YGUIlQHKPwcyEGR4nBZDddI2Ysuz.NmuXgpD.lZVn9ysYIeJ_CDlLKDO_OTInFu9iUhbO2RskRJH.PZrx5Hi4PtgRMIYnNcmDVOpR6dECE9sE_o4tqoBitP785iyzdxysvDe9XhNqQi3wae7aXZNtMmvwC5NZByfYP1p0gfGkvzp3Gs8.Z25W9r_eZpE3xfVSiMkvcMXsfMC2VGpJOr0Rg1YLriWXWXry6WKJXzyX2UsfhJmBzKKftCWCqLgwJBkab1TFnLP.4ArG4zJr.bEWvT5EYOyMsjny9IYoWjSvYZtSeI69ipPXr3e39YeSX4TnuvXLcCvwSjkQ6Z4kFGb3a_lUMgF_4nhUv9OYKIGlNZakr9lxBX_iTaLp9usREQ7g7ppf0GcLvtuFipSaaME.Cpr2IE6xWTgL_RR6YuRY8wpi8ILiJCWBqOypGGic31dHlZSTMpF6N9JCX2lCLDfFqdb5ILUXFOXVSetpmjaL3g3y2oiLXkhDbHclGJTbcPPmUCgDD5JmIg2gb5xpkGjifZHRdT.AAY9W.oTmurjbJGGbCY5oC34AiFQGjl8vvfSDBX9PKjGhKkH6b1ym6xKgtST8kXZ.ylp0qVibeb07UB9QDOXscGnjObATsK38GK6TDEYI8KbvgEPLrtmmA.TnmD0RmZOgTCla.rY3sc1wOsx0kdyLGW4rmVHFMTlOQIB64YiZiw2QW3ziq7Lp_zBse6kYdvit8Nne32BL4G2wsefrkgEyVjGmQrpknf3TGtGxMEySInj6XBixeb9VcqEa6kAJqw0W_tLx.NOZo2b1qc8UJCEpWhhaK_z06OezcGzeH0c0_Src3zW2u.J2ZetrkXEUcbC8wT6CFSXuyGPvxhwmvnfDG0AZIrsQldHL4bv8YeyMyoqiUQfwlcjl8M4WPmwPSfsrYlHcbdtHL1sxQIqH7mdDlsJC3oUqsdmA0tQtl3W4RTPtOMaZWSqMHI1UpCDdBdsoyEZCX.BLHJVc62LqM6TXqgIvFFQjJvFwFgCVVhQbO4fhgeWxFcMcFfYmh1TbiLtp6MJ1uL7PWSbWpWoU5sxAHrTJuDvclRGau5gVNfdQEXwxqjuZGiJsUv.zhq_4Mlz5Z_HANKKZoAOHZjXS95prR40b.xtOcxyZiuNhZUTI2qs4ExD.sUoD0sRtBbGFIAEXjpjoISYrzYznE4TkNqFb.tyt18gNbnjesBcMsxDmG.837qZV_Q2azEsV6w3qZjWFXomoF_lefJhty3rY429tBHapmF8ov_XksJrc4UFl3W_SX9uZ0ZjDJIGGvoQ2E2tlhdXCbRo_yydrd77M9x6.uv.SGQBonwO_XG8MCfRmpVy7WoKGVPXdQcSd5LnV.IifVnNkfDDSEu2Kg1DfiBUCSeaofwOpOdMuEPvhVLRCjct.SiBRTI32H3PsYEF796Bm1XAW5uxWjYgqETKNoPKHbO1j7qMM2vHEZR4ZfGVT5_HEmSqzZiz4njKnlqkUnjsWGsLwtmrO9Tiie3LPfndT0DvlPRfKg3ZpAGqXZ1Nfj1bb_0gaNYU8WAFjW0O.yASm0eQaT8ZkKH0t_wnZAPJTz7oHV1ICyH9Ywj7aqmulaeE2WtYVJKBnGsGTrN4ArVin76VON3X89smkk30AqaLvWn5XmdYhpqA3lfhF6b_k_rpu7FE2j3KFUCF36ImfE_dnOQrfa05rkeX5BPWDJ7YMahY47VK0Oa3ed6PjwFhYMV93jt0nqtixcPsFdcj5VhpS5vZ_aYJPNLrU0LNt8n..aEPlfyIpyP2uxvHjrb7miDY314KAKw.xTOF8ce8Wb5JCqeX_PAzGLXjKot06k7XMy_JjwBdq4j_cDDdTnLaNh3TH4XalctKyI9EM18TFplcSyg0PEaGapWRBnPYkLVPYuwjadzbXoncoYofH1BM6Yg0hlrXjTvSQ2u1PjFaHGS9S2qt7fAy4db5S8VWiGwx7xgvAaWzAB3GoUbQaawxTNF0mqgin4pvN9fsd8OC3mSpMNN.e04zjpzXlERro9eEsR20mzZJmRTx2CK9PgKQe1_ch0yQOmq_4WTUxRIMwMKP01r4iahitcl7Rm4AlUgDxDSbaUZrh2BhWRdVi85w35207KjVhE226tcsouFxdPgse2BOeTaMCFFuLx_xi_lVCc8Pj65e5lCIPRJDK_WR4IQYxCubtV9fWSx7GEOvTqLbvSMl4ImrbUxroEFoQNWK8ZnvR09TqnHmmZ4v3bOD6uqgxJalZY4',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c7d924fc9d24275';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,&quot;\/api\/users\/2?__cf_chl_rt_tk=cuHNr5udgKdZ0NqR177koCn4xToAhVSX.FcXxJyQ35A-1770076024-1.0.1.1-cwgm0Wvy2Uisi1_oNRzZTiG0s3zsk5moZlC5.OmdgFQ&quot;+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+classpath:reqres/users.feature:11
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And skipped">
+  <span class="keyword indention">And</span>
+  <span class="name">match response.data.id == testData.userId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And skipped">
+  <span class="keyword indention">And</span>
+  <span class="name">match response.data contains { email: '#string', first_name: '#string', last_name: '#string' }</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_1453165826.html">reqres/users.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_2810821747.html">@updateUser</a>
+       <a href="report-tag_3182320184.html">@positive</a>
+       <a href="report-tag_2178655105.html">@reqres</a>
+</div>
+
+
+  <span class="lead-duration duration">0.596</span>
+
+
+  <span data-toggle="collapse" class=" collapsable-control" data-target="#element-6">
+
+<div class="brief failed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">Actualizar datos de un usuario y verificar</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-6" class="collapse collapsable-details  in ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsable-control" data-target="#steps-7">
+
+<div class="brief failed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-7" class="inner-level collapse collapsable-details  in ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/users', testData.userId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">request testData.updateData</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method PUT</span>
+
+  <span class="lead-duration duration">0.593</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-8">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-8" class="collapse collapsable-details">
+        <pre>18:47:17.695 request:
+1 &gt; PUT https://reqres.in/api/users/2
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 49
+1 &gt; Host: reqres.in
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;name&quot;:&quot;morpheus updated&quot;,&quot;job&quot;:&quot;zion resident&quot;}
+
+18:47:18.285 response time in milliseconds: 588
+1 &lt; 403
+1 &lt; Date: Mon, 02 Feb 2026 23:47:04 GMT
+1 &lt; Content-Type: text/html; charset=UTF-8
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: close
+1 &lt; accept-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+1 &lt; cf-mitigated: challenge
+1 &lt; critical-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+1 &lt; cross-origin-embedder-policy: require-corp
+1 &lt; cross-origin-opener-policy: same-origin
+1 &lt; cross-origin-resource-policy: same-origin
+1 &lt; origin-agent-cluster: ?1
+1 &lt; permissions-policy: accelerometer=(),browsing-topics=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),interest-cohort=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=()
+1 &lt; referrer-policy: same-origin
+1 &lt; server-timing: chlray;desc=&quot;9c7d92539d085f2d&quot;
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; Cache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+1 &lt; Expires: Thu, 01 Jan 1970 00:00:01 GMT
+1 &lt; Report-To: {&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https:\/\/a.nel.cloudflare.com\/report\/v4?s=0bJIuQ94y2wYCKqQoQ6NXR24PItxuiTO%2F90WDyosX0KycpX4zfEl1HL5Br07fpW1enmEY93MS0F945jvJXqjfH%2FzH7YaVBxWP8a5qC2aicryduxIJPf78%2FQlHg%3D%3D&quot;}],&quot;group&quot;:&quot;cf-nel&quot;,&quot;max_age&quot;:604800}
+1 &lt; NEL: {&quot;success_fraction&quot;:0,&quot;report_to&quot;:&quot;cf-nel&quot;,&quot;max_age&quot;:604800}
+1 &lt; Vary: Accept-Encoding
+1 &lt; Server: cloudflare
+1 &lt; CF-RAY: 9c7d92539d085f2d-ATL
+&lt;!DOCTYPE html&gt;&lt;html lang=&quot;en-US&quot;&gt;&lt;head&gt;&lt;title&gt;Just a moment...&lt;/title&gt;&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot;&gt;&lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=Edge&quot;&gt;&lt;meta name=&quot;robots&quot; content=&quot;noindex,nofollow&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,&quot;Helvetica Neue&quot;,Arial,&quot;Noto Sans&quot;,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width &lt;= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+&quot;);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}&lt;/style&gt;&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;main-wrapper&quot; role=&quot;main&quot;&gt;&lt;div class=&quot;main-content&quot;&gt;&lt;noscript&gt;&lt;div class=&quot;h2&quot;&gt;&lt;span id=&quot;challenge-error-text&quot;&gt;Enable JavaScript and cookies to continue&lt;/span&gt;&lt;/div&gt;&lt;/noscript&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c7d92539d085f2d',cH: '7Jtu_GMs2grY8_BVEkz_G8lBiN29XetX.4FJGrmk4p4-1770076024-1.2.1.1-LYc3hQKgPDH8fgFyY9e_IyEeFeokB3OivSYaN9145LsbdVTouhtrpa7DBjBxYwsM',cUPMDTk:&quot;\/api\/users\/2?__cf_chl_tk=XSN8Yeqw4lGwiWZh2pFcWccD8hY0ypSXi5_gU_BXzLU-1770076024-1.0.1.1-9umGQGySeGaOkOqIpDbqcVU_PZ1du0N4SUmmUpou1oM&quot;,cFPWv: 'b',cITimeS: '1770076024',cTplC:0,cTplV:5,cTplB: '0',fa:&quot;\/api\/users\/2?__cf_chl_f_tk=XSN8Yeqw4lGwiWZh2pFcWccD8hY0ypSXi5_gU_BXzLU-1770076024-1.0.1.1-9umGQGySeGaOkOqIpDbqcVU_PZ1du0N4SUmmUpou1oM&quot;,md: 'PU3LqVbxwbsLVOHn5XH1kW9Xbx218tHcAmR7WwqUhTE-1770076024-1.2.1.1-QqgbmraMyY3ZG8PAbmKO_AYB7bAEMj9bwmhnZNHdkb47oTmELppD_AlbsZbudwM9V1_JASx2cmv1oD.L6TG1msS78a_imXS1CX2wkpsrYgb5.ulxzXWSpg.wTDkRRYZoPPzj9FqajA36rFVjwcTEbudW9uHUcnV8_oqTp8Fu7ZxRyH4BbPaRD.ngKXoC7fmhS03DAlto76LoC1I9HbmpeJuX.jKHYQ4hFj8x.lmOaB.02XFVyN8KPfb7G5ksNFgvwrSt02DJSNdQ.2MwO3MsR5fKshcMHn.bltXyGiQff6uJpGbVH7lArzTECOMc0jhGQ4m9249cINzM2a8yhAjqeHvxc0.zeojMG890CQkJ1v_OR.wDNZTV7tVlbNWNJ.0Yckk.JjC7GvDGQl9ayJy0XdIwxry5FpmK7KuKV8gCVa1YdaRnic3xcP_y_piJT0qJG3Srqvp4ZI2QxTieiOf1LdOGWGcZw5UPEe5uHgKcZhCGEbTIlrPqchL62duS2DasKDgbeTewOwmZGWNdmqAkWIDkwfS1ih9gW8nTfxy_.PsAi_mcNZL1OlxhlOKpCKqsvImXNXwq7qHQ_qag6drDSbSvrdbtA2VnGtitPWkG98bYwdbHj17p7EIctsvaFlUhLktwAiPdgJXTVZzxS2NOKiQifbhvxs5Itv.2NNGXLPT38sTBXZygPEHLKPV6G5rHz25P2ULrXZtkF9owoTh5LDT3FUkEENyLXCHfXLbK_p6VAkWphLo_l7.Wz2IN7pX2pqj_w4z.V6pWtPcRAeNYAJxvf_63LFj1iiCdQrDS.p2hQKhcN0IsHl2P36ZpsLCfpXm1lHECLMqpPYfJWate7dlptxOiBhi760dmqXtEY6e.6NFbtry53wj4G9pajM64JeQEvHG2kfp_odYF4S2ctYGLpHxrkx68X5g49Dp0fbc.wiGvhv0D.8pmp_Szj_p7',mdrd: 'QfJUj7DQLWqvX2F39hQLA3I3WsMDsLCAQsoipmvxbdw-1770076024-1.2.1.1-ZV6EPqOyHaihLDRP6Rh8ed2ZA1iY6qGsOAMq_A8ycwOa6psQoodBpxeF5xuLlWlpohgYKTmFgB8FG.TKXNov4MvT08N28IXU1nL6FY7q7qQXK_7mlY6G.So6jcDr5VacRIsgN429JEa2kSvwq9Wi9aEbRJoYyskW245CgfMGBirZORaHqXCYGvhswMJiLMv5JDrvqP_tN3GzegvlQ9TQZaW.07dn3qCr_qfbElPpudALTyF_nXW.fUm8sqrrh_VW9XdXoURx3G.bbZ2r2dF05Hr1SLFKHQR29drh4L5M0dsDukPrPn42q1wYQMmFdeyMUXSgdMY8drg6AH5LM9c_wyqA2yH5Phh.CGa.KkmuAO87ewQfUj80t0o6xYpjnc3VDzlBwghvw9UCdirSZUEFmu2cSAyNwCaRP_p47_ymubXAaPNmDmppVRe1k7YvrGfBIgBzrppcMkHmbfjBlCBJ5N8gqHRtQJREcNFcYVHmDVvJGuig6io2kwiVTksa9DLroZS9_FX2JAu_rY0HZ_ZreYVqhQZMaKMAlpWLBTayp_Dei1hkbWaXuoDq4dNz_u5_ZNIcB3MzJOyJhpq1bLTtc8AnoevB1FHD205POpMhfJM4m4vFmhVHWBFjm._PwCR9oqdIiVkm1YQqfpprr69chaKBx4JQYfO5e_p5RX0X1SwC3vPuaU4taUGHt_ZvLHxcMFaVc9g4eSsUzSSCWSnUTnjh9lrX9ZukfhDGAChX3Fl0QQbNH9YeTph2SaBKn0Sj9Hqh79qmwkNdKXpMBQsgbya0GWwxU27p8H9KmEP2Wp.E_qSGzpEvzmYo32yglh8ZM8qpRtVBnhMHINA4geGO.CoFB1wgPMI7UUZrsp4rD7Ub9oWyF26eWq0QcBi3svfQtYPRufOgMvFnwErlQsa04izQF4Zg.KMHJ9fmwpGp3qlpjZW4tYod6NUfjPfKoq.jOU799D1fNG8px.0RegfbInlicqEstMW66iYG_J7Ytkd2EXBVlnPwoeJKzXBHyVow_4bYwKFv09NX.HvTc9x1r9gsQ5WFiDoCOyGbj0IBeW9SOwtEmMI21I.9FtVjcN2oX1PYZjjyS5aDHCEX4zNkRnrhlCRSuZRjQ_94oATlJWZFzII5sDNsUVGJI9ceVsutFC7A0ybva9UZOt4Nj4CEcWTtInIRLffuA_0wUGIhj5SpTiSo_TC9ach_pinnj06YPbEBhQi_u5paWkegs9xw16fVB3EPAM1hEHaAl7pQYoNCmBUZB2LT43fa5J._osMYi69Taj1KorG8hKglJeW5LwVa3KZuc.n_4bx77OkYzYM6agXdsldG1aM4uLVjrDCYeH0YAA.3pF8SEgYGNmf5hOLQQMRDUUGfmqqORGZlWunB_r1cI8REAW6hyXTqfgpapOiNOfq47AYtZGNvn2EQdyDwuUkc1cvNbBquvLyFUD9Ahscd7zwkK6TMd0I9_NrhMHvQ1fiG2wvCeKzMg4n6CPYTQV2pXUZm4l3pgUBmgYRnDlrQ.kp2Pyk3UMo90VO5VcXoojnCoDO5.GeUawv877hdzrKsYNm8yGqDjIUPiEMP.I5ln06KIG6m5SW8NitYxCeBSUlAMWqLXCIUT2Z3Wq8VpZWC4KkC8emI7cemlL1_9uFwF.jy.vaNML3JdJakwq8H1HLqfTKjyMBNbqvw8Uyslae91eijb7DzBW8hQIpNQ7lQ2G8lup6D0d7t2gKX3sKlItJh0GSYob9RIzNaPvP2q_n3CEB9Jl5NRMq6zK2VDQhg8XO82Ze8fCQlbvTebHPdhAtS9DdHajUZjtwVPGvZqwz2lJMQrrBFhT86AZ.jYDgNt0vdcZvcnpHrrAGCIA0flFAfFiElpdCRQyvrMASUPGQjEej46DpM7a7jO_vtGCjgVapKg.Wj..KAYRaFuKEK6er9Uz0jAhxSjzR_zcPWqUMiO_e3t2ILYlFQYVcuobPUL4DG85BjwBEvuBJcNV0gRShqdxcqsHhKRJmKxumfaGCkzo.XiqwiB7Q5zva2TMVWnQ1zz7TQq05Depvmd7idGEJj6SPKeS64UBY02jWHevUcdurkfISLTPjG0urPNnbM2Q72VFOLEuOHbsit_lzTAG3VgSZ5A8ZNHXz6PWj.xwygIA8A6yKMRi8vVJvTLp_Bsa1.B0fp_rEBhwvYiVhEmebYDlT7hqLKUE6ga2RCEM6kjMz2.qmAj6LH1.zQpFDUJPwRCnp.chW.5Fnau1riBk7NBOIZEj2uMfFop53xRDtOp9fArHsGJjP3zhZkdoH.o8juubut0GwWMMznjVo66kXw6cMGvrKGcI.bCD5TUmHnbXWlbje2OcMYDbY1MrOl_n9ReQPYQhWgB9Sy47bw6v6piKF0V7L6Sxj9Yio8zdz17DmGb.81Lp9lGBPpF.Wm4ntFCtdItVsRewfpc5V0sXYOj6B1oTED3O562ES2W6LnsbnWbNBl3T6JDxwv0xfWXBBHw8uV0i0pxUyGp74Q.G8pDKuZCtEBI2xZw_UJcokTXTvQEeveuIIagFSMP4qf1C1sFvWu3fuDt3t56QBJrQMJk8OcmoCm0khLqdj56Gkt4Kc4FR8NZ19XCbe1A9R1MDql...LwFw4bekGiRG8wOSSCKySZIJ1O0obGjkO_D3BZAthjdXOAduJvMCKEwOcnop.HFkOtJWRHCU1vTi_5v2E0g01AEgwKjGPE1ZOhJh02cn.9UcMNk77WERDnjxE3fQBR3oOvZDcPUGrnvvHterzPnWi9wcMgx.8cTXmiWJL5LQajgKjBlyslalms.TGFxGy_A8cRy1Q4H_DcvKTzGs1l1IDUsT.DYh3SFuYZeYmVoBRkP.eOM7x_0YrAEsIjG971517LLPbOUVoWklbRW5gzq3NsAh_26heLQCnds3Q7B8I.KMOnHb1tJ_4RTesZFW1W8Cyrtra2g.5pS.vl1RlMFafA.JRkjadcn4udp_o.Z9T9whkZnAXrjdnjIaNAIubbYoM6.A2SMEh9joQS5dAPA9vHTgIw2nvPr9MtD57S4Cq6DE_voS2244',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c7d92539d085f2d';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,&quot;\/api\/users\/2?__cf_chl_rt_tk=XSN8Yeqw4lGwiWZh2pFcWccD8hY0ypSXi5_gU_BXzLU-1770076024-1.0.1.1-9umGQGySeGaOkOqIpDbqcVU_PZ1du0N4SUmmUpou1oM&quot;+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then failed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="message indention">
+      <div data-toggle="collapse" class=" collapsable-control" data-target="#msg-9">
+          <a>status</a>
+      </div>
+      <div id="msg-9" class="collapse collapsable-details  in ">
+        <pre>status code was: 403, expected: 200, response time in milliseconds: 588, url: https://reqres.in/api/users/2, response: 
+&lt;!DOCTYPE html&gt;&lt;html lang=&quot;en-US&quot;&gt;&lt;head&gt;&lt;title&gt;Just a moment...&lt;/title&gt;&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot;&gt;&lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=Edge&quot;&gt;&lt;meta name=&quot;robots&quot; content=&quot;noindex,nofollow&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,&quot;Helvetica Neue&quot;,Arial,&quot;Noto Sans&quot;,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width &lt;= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+&quot;);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}&lt;/style&gt;&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;main-wrapper&quot; role=&quot;main&quot;&gt;&lt;div class=&quot;main-content&quot;&gt;&lt;noscript&gt;&lt;div class=&quot;h2&quot;&gt;&lt;span id=&quot;challenge-error-text&quot;&gt;Enable JavaScript and cookies to continue&lt;/span&gt;&lt;/div&gt;&lt;/noscript&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c7d92539d085f2d',cH: '7Jtu_GMs2grY8_BVEkz_G8lBiN29XetX.4FJGrmk4p4-1770076024-1.2.1.1-LYc3hQKgPDH8fgFyY9e_IyEeFeokB3OivSYaN9145LsbdVTouhtrpa7DBjBxYwsM',cUPMDTk:&quot;\/api\/users\/2?__cf_chl_tk=XSN8Yeqw4lGwiWZh2pFcWccD8hY0ypSXi5_gU_BXzLU-1770076024-1.0.1.1-9umGQGySeGaOkOqIpDbqcVU_PZ1du0N4SUmmUpou1oM&quot;,cFPWv: 'b',cITimeS: '1770076024',cTplC:0,cTplV:5,cTplB: '0',fa:&quot;\/api\/users\/2?__cf_chl_f_tk=XSN8Yeqw4lGwiWZh2pFcWccD8hY0ypSXi5_gU_BXzLU-1770076024-1.0.1.1-9umGQGySeGaOkOqIpDbqcVU_PZ1du0N4SUmmUpou1oM&quot;,md: 'PU3LqVbxwbsLVOHn5XH1kW9Xbx218tHcAmR7WwqUhTE-1770076024-1.2.1.1-QqgbmraMyY3ZG8PAbmKO_AYB7bAEMj9bwmhnZNHdkb47oTmELppD_AlbsZbudwM9V1_JASx2cmv1oD.L6TG1msS78a_imXS1CX2wkpsrYgb5.ulxzXWSpg.wTDkRRYZoPPzj9FqajA36rFVjwcTEbudW9uHUcnV8_oqTp8Fu7ZxRyH4BbPaRD.ngKXoC7fmhS03DAlto76LoC1I9HbmpeJuX.jKHYQ4hFj8x.lmOaB.02XFVyN8KPfb7G5ksNFgvwrSt02DJSNdQ.2MwO3MsR5fKshcMHn.bltXyGiQff6uJpGbVH7lArzTECOMc0jhGQ4m9249cINzM2a8yhAjqeHvxc0.zeojMG890CQkJ1v_OR.wDNZTV7tVlbNWNJ.0Yckk.JjC7GvDGQl9ayJy0XdIwxry5FpmK7KuKV8gCVa1YdaRnic3xcP_y_piJT0qJG3Srqvp4ZI2QxTieiOf1LdOGWGcZw5UPEe5uHgKcZhCGEbTIlrPqchL62duS2DasKDgbeTewOwmZGWNdmqAkWIDkwfS1ih9gW8nTfxy_.PsAi_mcNZL1OlxhlOKpCKqsvImXNXwq7qHQ_qag6drDSbSvrdbtA2VnGtitPWkG98bYwdbHj17p7EIctsvaFlUhLktwAiPdgJXTVZzxS2NOKiQifbhvxs5Itv.2NNGXLPT38sTBXZygPEHLKPV6G5rHz25P2ULrXZtkF9owoTh5LDT3FUkEENyLXCHfXLbK_p6VAkWphLo_l7.Wz2IN7pX2pqj_w4z.V6pWtPcRAeNYAJxvf_63LFj1iiCdQrDS.p2hQKhcN0IsHl2P36ZpsLCfpXm1lHECLMqpPYfJWate7dlptxOiBhi760dmqXtEY6e.6NFbtry53wj4G9pajM64JeQEvHG2kfp_odYF4S2ctYGLpHxrkx68X5g49Dp0fbc.wiGvhv0D.8pmp_Szj_p7',mdrd: 'QfJUj7DQLWqvX2F39hQLA3I3WsMDsLCAQsoipmvxbdw-1770076024-1.2.1.1-ZV6EPqOyHaihLDRP6Rh8ed2ZA1iY6qGsOAMq_A8ycwOa6psQoodBpxeF5xuLlWlpohgYKTmFgB8FG.TKXNov4MvT08N28IXU1nL6FY7q7qQXK_7mlY6G.So6jcDr5VacRIsgN429JEa2kSvwq9Wi9aEbRJoYyskW245CgfMGBirZORaHqXCYGvhswMJiLMv5JDrvqP_tN3GzegvlQ9TQZaW.07dn3qCr_qfbElPpudALTyF_nXW.fUm8sqrrh_VW9XdXoURx3G.bbZ2r2dF05Hr1SLFKHQR29drh4L5M0dsDukPrPn42q1wYQMmFdeyMUXSgdMY8drg6AH5LM9c_wyqA2yH5Phh.CGa.KkmuAO87ewQfUj80t0o6xYpjnc3VDzlBwghvw9UCdirSZUEFmu2cSAyNwCaRP_p47_ymubXAaPNmDmppVRe1k7YvrGfBIgBzrppcMkHmbfjBlCBJ5N8gqHRtQJREcNFcYVHmDVvJGuig6io2kwiVTksa9DLroZS9_FX2JAu_rY0HZ_ZreYVqhQZMaKMAlpWLBTayp_Dei1hkbWaXuoDq4dNz_u5_ZNIcB3MzJOyJhpq1bLTtc8AnoevB1FHD205POpMhfJM4m4vFmhVHWBFjm._PwCR9oqdIiVkm1YQqfpprr69chaKBx4JQYfO5e_p5RX0X1SwC3vPuaU4taUGHt_ZvLHxcMFaVc9g4eSsUzSSCWSnUTnjh9lrX9ZukfhDGAChX3Fl0QQbNH9YeTph2SaBKn0Sj9Hqh79qmwkNdKXpMBQsgbya0GWwxU27p8H9KmEP2Wp.E_qSGzpEvzmYo32yglh8ZM8qpRtVBnhMHINA4geGO.CoFB1wgPMI7UUZrsp4rD7Ub9oWyF26eWq0QcBi3svfQtYPRufOgMvFnwErlQsa04izQF4Zg.KMHJ9fmwpGp3qlpjZW4tYod6NUfjPfKoq.jOU799D1fNG8px.0RegfbInlicqEstMW66iYG_J7Ytkd2EXBVlnPwoeJKzXBHyVow_4bYwKFv09NX.HvTc9x1r9gsQ5WFiDoCOyGbj0IBeW9SOwtEmMI21I.9FtVjcN2oX1PYZjjyS5aDHCEX4zNkRnrhlCRSuZRjQ_94oATlJWZFzII5sDNsUVGJI9ceVsutFC7A0ybva9UZOt4Nj4CEcWTtInIRLffuA_0wUGIhj5SpTiSo_TC9ach_pinnj06YPbEBhQi_u5paWkegs9xw16fVB3EPAM1hEHaAl7pQYoNCmBUZB2LT43fa5J._osMYi69Taj1KorG8hKglJeW5LwVa3KZuc.n_4bx77OkYzYM6agXdsldG1aM4uLVjrDCYeH0YAA.3pF8SEgYGNmf5hOLQQMRDUUGfmqqORGZlWunB_r1cI8REAW6hyXTqfgpapOiNOfq47AYtZGNvn2EQdyDwuUkc1cvNbBquvLyFUD9Ahscd7zwkK6TMd0I9_NrhMHvQ1fiG2wvCeKzMg4n6CPYTQV2pXUZm4l3pgUBmgYRnDlrQ.kp2Pyk3UMo90VO5VcXoojnCoDO5.GeUawv877hdzrKsYNm8yGqDjIUPiEMP.I5ln06KIG6m5SW8NitYxCeBSUlAMWqLXCIUT2Z3Wq8VpZWC4KkC8emI7cemlL1_9uFwF.jy.vaNML3JdJakwq8H1HLqfTKjyMBNbqvw8Uyslae91eijb7DzBW8hQIpNQ7lQ2G8lup6D0d7t2gKX3sKlItJh0GSYob9RIzNaPvP2q_n3CEB9Jl5NRMq6zK2VDQhg8XO82Ze8fCQlbvTebHPdhAtS9DdHajUZjtwVPGvZqwz2lJMQrrBFhT86AZ.jYDgNt0vdcZvcnpHrrAGCIA0flFAfFiElpdCRQyvrMASUPGQjEej46DpM7a7jO_vtGCjgVapKg.Wj..KAYRaFuKEK6er9Uz0jAhxSjzR_zcPWqUMiO_e3t2ILYlFQYVcuobPUL4DG85BjwBEvuBJcNV0gRShqdxcqsHhKRJmKxumfaGCkzo.XiqwiB7Q5zva2TMVWnQ1zz7TQq05Depvmd7idGEJj6SPKeS64UBY02jWHevUcdurkfISLTPjG0urPNnbM2Q72VFOLEuOHbsit_lzTAG3VgSZ5A8ZNHXz6PWj.xwygIA8A6yKMRi8vVJvTLp_Bsa1.B0fp_rEBhwvYiVhEmebYDlT7hqLKUE6ga2RCEM6kjMz2.qmAj6LH1.zQpFDUJPwRCnp.chW.5Fnau1riBk7NBOIZEj2uMfFop53xRDtOp9fArHsGJjP3zhZkdoH.o8juubut0GwWMMznjVo66kXw6cMGvrKGcI.bCD5TUmHnbXWlbje2OcMYDbY1MrOl_n9ReQPYQhWgB9Sy47bw6v6piKF0V7L6Sxj9Yio8zdz17DmGb.81Lp9lGBPpF.Wm4ntFCtdItVsRewfpc5V0sXYOj6B1oTED3O562ES2W6LnsbnWbNBl3T6JDxwv0xfWXBBHw8uV0i0pxUyGp74Q.G8pDKuZCtEBI2xZw_UJcokTXTvQEeveuIIagFSMP4qf1C1sFvWu3fuDt3t56QBJrQMJk8OcmoCm0khLqdj56Gkt4Kc4FR8NZ19XCbe1A9R1MDql...LwFw4bekGiRG8wOSSCKySZIJ1O0obGjkO_D3BZAthjdXOAduJvMCKEwOcnop.HFkOtJWRHCU1vTi_5v2E0g01AEgwKjGPE1ZOhJh02cn.9UcMNk77WERDnjxE3fQBR3oOvZDcPUGrnvvHterzPnWi9wcMgx.8cTXmiWJL5LQajgKjBlyslalms.TGFxGy_A8cRy1Q4H_DcvKTzGs1l1IDUsT.DYh3SFuYZeYmVoBRkP.eOM7x_0YrAEsIjG971517LLPbOUVoWklbRW5gzq3NsAh_26heLQCnds3Q7B8I.KMOnHb1tJ_4RTesZFW1W8Cyrtra2g.5pS.vl1RlMFafA.JRkjadcn4udp_o.Z9T9whkZnAXrjdnjIaNAIubbYoM6.A2SMEh9joQS5dAPA9vHTgIw2nvPr9MtD57S4Cq6DE_voS2244',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c7d92539d085f2d';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,&quot;\/api\/users\/2?__cf_chl_rt_tk=XSN8Yeqw4lGwiWZh2pFcWccD8hY0ypSXi5_gU_BXzLU-1770076024-1.0.1.1-9umGQGySeGaOkOqIpDbqcVU_PZ1du0N4SUmmUpou1oM&quot;+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+classpath:reqres/users.feature:20</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-10">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-10" class="collapse collapsable-details">
+        <pre>18:47:18.291 classpath:reqres/users.feature:20
+Then status 200
+status code was: 403, expected: 200, response time in milliseconds: 588, url: https://reqres.in/api/users/2, response: 
+&lt;!DOCTYPE html&gt;&lt;html lang=&quot;en-US&quot;&gt;&lt;head&gt;&lt;title&gt;Just a moment...&lt;/title&gt;&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot;&gt;&lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=Edge&quot;&gt;&lt;meta name=&quot;robots&quot; content=&quot;noindex,nofollow&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,&quot;Helvetica Neue&quot;,Arial,&quot;Noto Sans&quot;,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width &lt;= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+&quot;);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}&lt;/style&gt;&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;main-wrapper&quot; role=&quot;main&quot;&gt;&lt;div class=&quot;main-content&quot;&gt;&lt;noscript&gt;&lt;div class=&quot;h2&quot;&gt;&lt;span id=&quot;challenge-error-text&quot;&gt;Enable JavaScript and cookies to continue&lt;/span&gt;&lt;/div&gt;&lt;/noscript&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c7d92539d085f2d',cH: '7Jtu_GMs2grY8_BVEkz_G8lBiN29XetX.4FJGrmk4p4-1770076024-1.2.1.1-LYc3hQKgPDH8fgFyY9e_IyEeFeokB3OivSYaN9145LsbdVTouhtrpa7DBjBxYwsM',cUPMDTk:&quot;\/api\/users\/2?__cf_chl_tk=XSN8Yeqw4lGwiWZh2pFcWccD8hY0ypSXi5_gU_BXzLU-1770076024-1.0.1.1-9umGQGySeGaOkOqIpDbqcVU_PZ1du0N4SUmmUpou1oM&quot;,cFPWv: 'b',cITimeS: '1770076024',cTplC:0,cTplV:5,cTplB: '0',fa:&quot;\/api\/users\/2?__cf_chl_f_tk=XSN8Yeqw4lGwiWZh2pFcWccD8hY0ypSXi5_gU_BXzLU-1770076024-1.0.1.1-9umGQGySeGaOkOqIpDbqcVU_PZ1du0N4SUmmUpou1oM&quot;,md: 'PU3LqVbxwbsLVOHn5XH1kW9Xbx218tHcAmR7WwqUhTE-1770076024-1.2.1.1-QqgbmraMyY3ZG8PAbmKO_AYB7bAEMj9bwmhnZNHdkb47oTmELppD_AlbsZbudwM9V1_JASx2cmv1oD.L6TG1msS78a_imXS1CX2wkpsrYgb5.ulxzXWSpg.wTDkRRYZoPPzj9FqajA36rFVjwcTEbudW9uHUcnV8_oqTp8Fu7ZxRyH4BbPaRD.ngKXoC7fmhS03DAlto76LoC1I9HbmpeJuX.jKHYQ4hFj8x.lmOaB.02XFVyN8KPfb7G5ksNFgvwrSt02DJSNdQ.2MwO3MsR5fKshcMHn.bltXyGiQff6uJpGbVH7lArzTECOMc0jhGQ4m9249cINzM2a8yhAjqeHvxc0.zeojMG890CQkJ1v_OR.wDNZTV7tVlbNWNJ.0Yckk.JjC7GvDGQl9ayJy0XdIwxry5FpmK7KuKV8gCVa1YdaRnic3xcP_y_piJT0qJG3Srqvp4ZI2QxTieiOf1LdOGWGcZw5UPEe5uHgKcZhCGEbTIlrPqchL62duS2DasKDgbeTewOwmZGWNdmqAkWIDkwfS1ih9gW8nTfxy_.PsAi_mcNZL1OlxhlOKpCKqsvImXNXwq7qHQ_qag6drDSbSvrdbtA2VnGtitPWkG98bYwdbHj17p7EIctsvaFlUhLktwAiPdgJXTVZzxS2NOKiQifbhvxs5Itv.2NNGXLPT38sTBXZygPEHLKPV6G5rHz25P2ULrXZtkF9owoTh5LDT3FUkEENyLXCHfXLbK_p6VAkWphLo_l7.Wz2IN7pX2pqj_w4z.V6pWtPcRAeNYAJxvf_63LFj1iiCdQrDS.p2hQKhcN0IsHl2P36ZpsLCfpXm1lHECLMqpPYfJWate7dlptxOiBhi760dmqXtEY6e.6NFbtry53wj4G9pajM64JeQEvHG2kfp_odYF4S2ctYGLpHxrkx68X5g49Dp0fbc.wiGvhv0D.8pmp_Szj_p7',mdrd: 'QfJUj7DQLWqvX2F39hQLA3I3WsMDsLCAQsoipmvxbdw-1770076024-1.2.1.1-ZV6EPqOyHaihLDRP6Rh8ed2ZA1iY6qGsOAMq_A8ycwOa6psQoodBpxeF5xuLlWlpohgYKTmFgB8FG.TKXNov4MvT08N28IXU1nL6FY7q7qQXK_7mlY6G.So6jcDr5VacRIsgN429JEa2kSvwq9Wi9aEbRJoYyskW245CgfMGBirZORaHqXCYGvhswMJiLMv5JDrvqP_tN3GzegvlQ9TQZaW.07dn3qCr_qfbElPpudALTyF_nXW.fUm8sqrrh_VW9XdXoURx3G.bbZ2r2dF05Hr1SLFKHQR29drh4L5M0dsDukPrPn42q1wYQMmFdeyMUXSgdMY8drg6AH5LM9c_wyqA2yH5Phh.CGa.KkmuAO87ewQfUj80t0o6xYpjnc3VDzlBwghvw9UCdirSZUEFmu2cSAyNwCaRP_p47_ymubXAaPNmDmppVRe1k7YvrGfBIgBzrppcMkHmbfjBlCBJ5N8gqHRtQJREcNFcYVHmDVvJGuig6io2kwiVTksa9DLroZS9_FX2JAu_rY0HZ_ZreYVqhQZMaKMAlpWLBTayp_Dei1hkbWaXuoDq4dNz_u5_ZNIcB3MzJOyJhpq1bLTtc8AnoevB1FHD205POpMhfJM4m4vFmhVHWBFjm._PwCR9oqdIiVkm1YQqfpprr69chaKBx4JQYfO5e_p5RX0X1SwC3vPuaU4taUGHt_ZvLHxcMFaVc9g4eSsUzSSCWSnUTnjh9lrX9ZukfhDGAChX3Fl0QQbNH9YeTph2SaBKn0Sj9Hqh79qmwkNdKXpMBQsgbya0GWwxU27p8H9KmEP2Wp.E_qSGzpEvzmYo32yglh8ZM8qpRtVBnhMHINA4geGO.CoFB1wgPMI7UUZrsp4rD7Ub9oWyF26eWq0QcBi3svfQtYPRufOgMvFnwErlQsa04izQF4Zg.KMHJ9fmwpGp3qlpjZW4tYod6NUfjPfKoq.jOU799D1fNG8px.0RegfbInlicqEstMW66iYG_J7Ytkd2EXBVlnPwoeJKzXBHyVow_4bYwKFv09NX.HvTc9x1r9gsQ5WFiDoCOyGbj0IBeW9SOwtEmMI21I.9FtVjcN2oX1PYZjjyS5aDHCEX4zNkRnrhlCRSuZRjQ_94oATlJWZFzII5sDNsUVGJI9ceVsutFC7A0ybva9UZOt4Nj4CEcWTtInIRLffuA_0wUGIhj5SpTiSo_TC9ach_pinnj06YPbEBhQi_u5paWkegs9xw16fVB3EPAM1hEHaAl7pQYoNCmBUZB2LT43fa5J._osMYi69Taj1KorG8hKglJeW5LwVa3KZuc.n_4bx77OkYzYM6agXdsldG1aM4uLVjrDCYeH0YAA.3pF8SEgYGNmf5hOLQQMRDUUGfmqqORGZlWunB_r1cI8REAW6hyXTqfgpapOiNOfq47AYtZGNvn2EQdyDwuUkc1cvNbBquvLyFUD9Ahscd7zwkK6TMd0I9_NrhMHvQ1fiG2wvCeKzMg4n6CPYTQV2pXUZm4l3pgUBmgYRnDlrQ.kp2Pyk3UMo90VO5VcXoojnCoDO5.GeUawv877hdzrKsYNm8yGqDjIUPiEMP.I5ln06KIG6m5SW8NitYxCeBSUlAMWqLXCIUT2Z3Wq8VpZWC4KkC8emI7cemlL1_9uFwF.jy.vaNML3JdJakwq8H1HLqfTKjyMBNbqvw8Uyslae91eijb7DzBW8hQIpNQ7lQ2G8lup6D0d7t2gKX3sKlItJh0GSYob9RIzNaPvP2q_n3CEB9Jl5NRMq6zK2VDQhg8XO82Ze8fCQlbvTebHPdhAtS9DdHajUZjtwVPGvZqwz2lJMQrrBFhT86AZ.jYDgNt0vdcZvcnpHrrAGCIA0flFAfFiElpdCRQyvrMASUPGQjEej46DpM7a7jO_vtGCjgVapKg.Wj..KAYRaFuKEK6er9Uz0jAhxSjzR_zcPWqUMiO_e3t2ILYlFQYVcuobPUL4DG85BjwBEvuBJcNV0gRShqdxcqsHhKRJmKxumfaGCkzo.XiqwiB7Q5zva2TMVWnQ1zz7TQq05Depvmd7idGEJj6SPKeS64UBY02jWHevUcdurkfISLTPjG0urPNnbM2Q72VFOLEuOHbsit_lzTAG3VgSZ5A8ZNHXz6PWj.xwygIA8A6yKMRi8vVJvTLp_Bsa1.B0fp_rEBhwvYiVhEmebYDlT7hqLKUE6ga2RCEM6kjMz2.qmAj6LH1.zQpFDUJPwRCnp.chW.5Fnau1riBk7NBOIZEj2uMfFop53xRDtOp9fArHsGJjP3zhZkdoH.o8juubut0GwWMMznjVo66kXw6cMGvrKGcI.bCD5TUmHnbXWlbje2OcMYDbY1MrOl_n9ReQPYQhWgB9Sy47bw6v6piKF0V7L6Sxj9Yio8zdz17DmGb.81Lp9lGBPpF.Wm4ntFCtdItVsRewfpc5V0sXYOj6B1oTED3O562ES2W6LnsbnWbNBl3T6JDxwv0xfWXBBHw8uV0i0pxUyGp74Q.G8pDKuZCtEBI2xZw_UJcokTXTvQEeveuIIagFSMP4qf1C1sFvWu3fuDt3t56QBJrQMJk8OcmoCm0khLqdj56Gkt4Kc4FR8NZ19XCbe1A9R1MDql...LwFw4bekGiRG8wOSSCKySZIJ1O0obGjkO_D3BZAthjdXOAduJvMCKEwOcnop.HFkOtJWRHCU1vTi_5v2E0g01AEgwKjGPE1ZOhJh02cn.9UcMNk77WERDnjxE3fQBR3oOvZDcPUGrnvvHterzPnWi9wcMgx.8cTXmiWJL5LQajgKjBlyslalms.TGFxGy_A8cRy1Q4H_DcvKTzGs1l1IDUsT.DYh3SFuYZeYmVoBRkP.eOM7x_0YrAEsIjG971517LLPbOUVoWklbRW5gzq3NsAh_26heLQCnds3Q7B8I.KMOnHb1tJ_4RTesZFW1W8Cyrtra2g.5pS.vl1RlMFafA.JRkjadcn4udp_o.Z9T9whkZnAXrjdnjIaNAIubbYoM6.A2SMEh9joQS5dAPA9vHTgIw2nvPr9MtD57S4Cq6DE_voS2244',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c7d92539d085f2d';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,&quot;\/api\/users\/2?__cf_chl_rt_tk=XSN8Yeqw4lGwiWZh2pFcWccD8hY0ypSXi5_gU_BXzLU-1770076024-1.0.1.1-9umGQGySeGaOkOqIpDbqcVU_PZ1du0N4SUmmUpou1oM&quot;+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+classpath:reqres/users.feature:20
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And skipped">
+  <span class="keyword indention">And</span>
+  <span class="name">match response.name == testData.updateData.name</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And skipped">
+  <span class="keyword indention">And</span>
+  <span class="name">match response.job == testData.updateData.job</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And skipped">
+  <span class="keyword indention">And</span>
+  <span class="name">match response contains { updatedAt: '#string' }</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_1453165826.html">reqres/users.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_576374869.html">@deleteUser</a>
+       <a href="report-tag_3182320184.html">@positive</a>
+       <a href="report-tag_2178655105.html">@reqres</a>
+</div>
+
+
+  <span class="lead-duration duration">0.595</span>
+
+
+  <span data-toggle="collapse" class=" collapsable-control" data-target="#element-11">
+
+<div class="brief failed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">Eliminar un usuario del sistema</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-11" class="collapse collapsable-details  in ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsable-control" data-target="#steps-12">
+
+<div class="brief failed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-12" class="inner-level collapse collapsable-details  in ">
+      <div class="step">
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/users', testData.deleteUserId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method DELETE</span>
+
+  <span class="lead-duration duration">0.594</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-13">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-13" class="collapse collapsable-details">
+        <pre>18:47:18.303 request:
+1 &gt; DELETE https://reqres.in/api/users/2
+1 &gt; Host: reqres.in
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:47:18.895 response time in milliseconds: 590
+1 &lt; 403
+1 &lt; Date: Mon, 02 Feb 2026 23:47:05 GMT
+1 &lt; Content-Type: text/html; charset=UTF-8
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: close
+1 &lt; accept-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+1 &lt; cf-mitigated: challenge
+1 &lt; critical-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+1 &lt; cross-origin-embedder-policy: require-corp
+1 &lt; cross-origin-opener-policy: same-origin
+1 &lt; cross-origin-resource-policy: same-origin
+1 &lt; origin-agent-cluster: ?1
+1 &lt; permissions-policy: accelerometer=(),browsing-topics=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),interest-cohort=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=()
+1 &lt; referrer-policy: same-origin
+1 &lt; server-timing: chlray;desc=&quot;9c7d92572ff4af76&quot;
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; Cache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+1 &lt; Expires: Thu, 01 Jan 1970 00:00:01 GMT
+1 &lt; Report-To: {&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https:\/\/a.nel.cloudflare.com\/report\/v4?s=aszSjjG%2FERlpK66Ml6%2FgzAL31DNGPM3R5gXK8nNGuQDvZXTBh3UaA3wctYL9FhReTtWuTqhDbcvpFGOvOk0iAwEFdaA0FusQl1uuKHw8jV6Og8thT611LP%2FnjA%3D%3D&quot;}],&quot;group&quot;:&quot;cf-nel&quot;,&quot;max_age&quot;:604800}
+1 &lt; NEL: {&quot;success_fraction&quot;:0,&quot;report_to&quot;:&quot;cf-nel&quot;,&quot;max_age&quot;:604800}
+1 &lt; Vary: Accept-Encoding
+1 &lt; Server: cloudflare
+1 &lt; CF-RAY: 9c7d92572ff4af76-ATL
+&lt;!DOCTYPE html&gt;&lt;html lang=&quot;en-US&quot;&gt;&lt;head&gt;&lt;title&gt;Just a moment...&lt;/title&gt;&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot;&gt;&lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=Edge&quot;&gt;&lt;meta name=&quot;robots&quot; content=&quot;noindex,nofollow&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,&quot;Helvetica Neue&quot;,Arial,&quot;Noto Sans&quot;,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width &lt;= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+&quot;);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}&lt;/style&gt;&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;main-wrapper&quot; role=&quot;main&quot;&gt;&lt;div class=&quot;main-content&quot;&gt;&lt;noscript&gt;&lt;div class=&quot;h2&quot;&gt;&lt;span id=&quot;challenge-error-text&quot;&gt;Enable JavaScript and cookies to continue&lt;/span&gt;&lt;/div&gt;&lt;/noscript&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c7d92572ff4af76',cH: 'kWQN31Umk23bPk_UqwFtDqgb2DbQADljdoYQ4Z8QsyE-1770076025-1.2.1.1-CeWiEt.2Y3_P1V1DG5ZVkffSKNWhAIxOYGcNmDjVvhKGbOHjmNhRAVh4hSt2CETt',cUPMDTk:&quot;\/api\/users\/2?__cf_chl_tk=06tgJFdp9Y.e4V8mBaV20vOytO5pVthnux1VybUNAas-1770076025-1.0.1.1-z6xFGRv7VScsh65h_wWPh7g.sBS13TYieOUDICA1xM0&quot;,cFPWv: 'b',cITimeS: '1770076025',cTplC:0,cTplV:5,cTplB: '0',fa:&quot;\/api\/users\/2?__cf_chl_f_tk=06tgJFdp9Y.e4V8mBaV20vOytO5pVthnux1VybUNAas-1770076025-1.0.1.1-z6xFGRv7VScsh65h_wWPh7g.sBS13TYieOUDICA1xM0&quot;,md: 'ZYh6N4CTVju9bXd_i6RoFfJDyltDxAIASHIV09CbUBs-1770076025-1.2.1.1-OPmP.XcjB5ubkhPPaF_2EWS951nAyg7qIn3_KyNWeq0E2NOK3TMZHYrtz22lOv3aTulbR2qtAVlh33_4TzFu_j.z2qqIy2fFXsPQa4lRtNqGxXeVqsIrWEgvZeD53qcc4LDPZ9Ui7P39TPecJNpjQz72h.DkLUGVcSD.jKVLBbzbT5A.32WgsZdJ9fUcRzYGSvU1znIZv.0BTWOUftqrfVi6S5_4OSggW_aoRtj.ldECezyvMxIb8aXz0m1f_qslxY8PXyQc4ti7x2dsR4giJMIgqQH5NFOsHGmwDyH0Yx4h5RxQ4P57H0VOzv6Bbu99zUVw5tJeXOCgPNFxSqLR2pmG55vyF_MAayb2aTgKFYUyZbelkIBhGiVSqBxFuqF3SuAgGngrGFKylfAe4r02h7jbXuCj6gOcBhwBrtlXV0ylNo_KiWw2NIPpuzEuW3PkdeFTR_8JdSYuYKg3THN7Se2CeaQObMDxxtnwMRsXm7G7YiktJBnI6_KqiakhyJNyL2AM2KC1hYev5QZrdkkNVcGsMGIV.I9YVuYrOwYwGnNzCo.JBj_sjvg0AbX3bEIQoH79WKYedJx.52h60YEIh1aGB957g5jbfm4oY9CAprlsY7vmnoDxRUbl1rEKQqnKTDwtOZeM8Xjm2J99VNZPOJKXSLeIa0FfwwOUA.J5424OJLpa6HqTwAzMplR78TSoRgvEdfTTt602Aqp00jetZGaHJppkD1Y17o6QJbfJPWgJaRs969JKXkMy7TKuE2s.IHATXZg7rSx4FHC9kUVvUZUfcYKbp7N8JWi8Ptm5PxOYJeUpz443v1khnj3miVmEo4vXB3t53U_i4P19NWTxp1lzUKm2.O6aKhuEoFXsxgdEz.EQgWJpJJOSOV5gag6jL5xnRjWkOsyxCRimZ_qVzN8lnz_UpDtV1VMaFnPQUg3OqbiVQ827uwLf613r8hTF',mdrd: 'EnQ.2LFz8ilHg35kbY3.h5kVAFfndhe4i_BDbmpYKtI-1770076025-1.2.1.1-Xt7Cv7BDUyOlE.NksKKR.6y_0R4fsGJooZoaUl6YnRz7PQr8W4iFfThx3F20jJnVAL0MHz4nYYmhVIcg0RMYkCQ6Eu1f2AH4pKEVb_6eDzAUk0gFEiF644XFSklfMYGw1yVfKExZURcXpa2frAu0FNSPyjzPWyjpE3JSO01eJdDQLchdddkvcL7Xnh0WDJedGqMiUcd016xHcBLVnL9jTLxlQ.C9TthcRRuevyYGTBzn4FbTWaOejRr3D.w6V4T36ksJXVlLICLOkSTDeRx0CmhvDus9YesMj25gPT59xHBg7KHV5dkGXKtyzeGE6RkGYZ6cvocqxzKaJTtPLxWRpVXEmxWp4BUaKHEKiYjzBzgLcrK5115WipA32ly57MXuUTCiEJXZfKkmBl_oNWnoUjNRSg_MKAzcFh35JWkX93TrgmHlgxraz9lBe1yAjgkD34kKCSN_UCKOkc2dg3ZEczFGkTiN516EbIAhpw2S0Zjsp5wbZULCTViDeg2JpdtKaGX7tR_fjC7iTB4wAMGafdZKi42R6CrGJxF88.C6XHBrWMpHssCXqg7HUaivqRU0bUnsVUCr.5FeuzZ_2xcmUQSoLPXwJOawoMTgBHj4GBsVv.9cNvu1uR.SeCMRcQ1AAdP4xwvadl4Nd8r_L8QZcTj481LvGjbePzutFsLgEl4Qo8xKq3gQMpKVS71TOMyJpFt41YCxJv16xxI_b1U2xp0Ez4ygkSNWz6nxkcT7GL3qr0fyE2XTZC1cmacBIFei6SIKYsVfyF2qXtJGzTrL3BvvYi0MV87D2s9bPBSCy0Fa7OsplfAXtGV6V9JQUXqZy1ElyoXwkyHE6zeeyKThghApnSqnSqAcCeG3MBUa8zIqFcp_ybKsg9jh0CBCLvuxaaVOStptDCoNrlwPTOBD8aWoft9Fo4X1VNSyUwZICH6tTWtbOSMvzTtlLyQmsIyyYm9GxDQtHQkm65J77QhVfp3whNJsLTIWLgTojHQvTB7ua6.fm1FDnqkIvqd.T3NI3oZ.P.a02zcyeU__7O1OImFphiBTODO4oEJj.s4wLkpgi9hpaHFDpInCq_nSDWN4dwDQMZechdeoXJdwTAyXMs5.16lswxx08JKtsOEuJYK7AYEWHKW0cLSZGqfvpa_vvnfVNJ.rCCcqpbQ8MNBORXM8hSEzwxd8w0w2Z3K3NDi33xFe1xkPa4Pe73mgD2vI3eTWT_Wk2PNZWsYPj1ay4MkB604cmwbGHbaL.E5fU.uW0XZu005DPaPLvt9K0xzG6op07__jEBLrWEvcaeEcgIquzLdiQPMAMPsvCf4xxwPhz14GrMP1BeNIDXB2ZeAoXgo1NGoyAu.fKlQHIau1GM3PLTYC5VXZSPDUuc07MMUeFzQQphPzVWJCbHMYhaaKMyae_0HomyKxDuU3CLt0w2iT.GL6QE66TMc57JlE5gvBX246KbhnNlFHEPy9ufEFmu4AIkgB.ujoMd_jwgo8Iycb3X0NLaBMpCJ2Z7twZgInZ.p1b_Pq.nVxV7XJPb_83NaKw7Ejp8nxTpC09dBBfantCVxBG8WyVKlrMAeUcYFW4OyT77_0fHwvCClUrDSJlmDzdAptoeLiUDTGL7zS9q8KJNxoE_dT1aRG1YsTCeouBeMwUpItpP41NYyupZLMadLICG6VkmYRSEQyvfSnBGJf6LlESEmuhzVSLhmp.QAEHtxllATBvedRpxr71qjdF_wNGJiFP0yXVfPsDWzzVzc0AGy_4u9DRo5sefuki5IsNnPOqKXYjo90Axu_vmn86jIDVfR54yt.4qww_HlEfN5Cos4NEbfbo.26AR4N.6702InAHX_GGwKiuZscBQeM3mo3kTZjN7E97S8HS34Dce0K0MyufnXPUYqTRgMP0fX5e_dmFK1IL09msYECToTdUo9G8Ru9dm7KrJNYcK0YiUSxvNExgDkkfoJ8uAl_PPNYF3IuJXJI8Pk0o1EyRrsSbnwQVu6A.iC6GmFz9lV0xWAvrv7JXWiu1g_JU4oQHSVU1zcI5cPcNqPz_HDuIq35H2qUcF57YNEpBtK84_5waxdIuBmptrMOW3oQPC3abEwvovnSqdU9MxeMvNGbUYrwGXsPKsjT_d4cuMgWCEwsONDFRBZYoL7sBvKuWx6K2lMv6yogw4O1k3LiXnev7FUGuUlMiok6gTM5i2e_M92S4wq1FMbmBXqeciHRjrk2AnDADloMlZEfFxbNQhY2FonjfKP5zA8yPCEl7z9lN4h.QlJ1tFTQl6YmIdVBSfqi2pnMDD5bfQDlvkVYq2m5vDtOTNhW_McnvffVEPAOZDuryICY3WxX4g0__8wU0rTwabXXLtWbGb9TxjajU27LyeIXp0476bVRsOMjAYlda0_SqNYGqOFdIpJ1DfVPclwp0CrpvVjX9eJ6_d_1Or2PGsQog3PXikOF5PqgFseb2.ELxgzYUWwhcxLmnwCEX9Pbh.mhsib9ou4yUAfTTomt8UD4T0gLKdFKG_DjvGIRWg5r_ZcbJ4NPMdeJmX8Unl2.r_FsuekJ2s3Nzt4yJgHB0lPBSzbi2brnlXY3oTDH6u70BbkTUbQ6Uy4fzaY6T4MaYVVamRx8ed7reB8gPVnJ9qOPRIvNpgQGcRRpdBEtiwFQVOwyk81Zw4ZRzO4r1ScMgtxJkoEY6jXEksjbLFJwDOLtFViJdmmUX84pzCwIOxW7fuMnSdhNnF9K9KGEDZHumZYz.7LMUANOzABB5Jjgx99BJ0K9LcOg0Rz8BgZVd4hrDNruqD9MfnJ8oYc8.NQ0mcOWTFK4LPyO8KhKVkjjzQ1C111mfuVoqtNNhd7MOBpchMuandf3tZcEW.6I_9lmcytfr_wrrcccvPspy7DtjU70Fj2HFKMRlicoR2cAdM_T3LOhpbx69X5RuEtYvFJT__k',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c7d92572ff4af76';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,&quot;\/api\/users\/2?__cf_chl_rt_tk=06tgJFdp9Y.e4V8mBaV20vOytO5pVthnux1VybUNAas-1770076025-1.0.1.1-z6xFGRv7VScsh65h_wWPh7g.sBS13TYieOUDICA1xM0&quot;+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then failed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 204</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="message indention">
+      <div data-toggle="collapse" class=" collapsable-control" data-target="#msg-14">
+          <a>status</a>
+      </div>
+      <div id="msg-14" class="collapse collapsable-details  in ">
+        <pre>status code was: 403, expected: 204, response time in milliseconds: 590, url: https://reqres.in/api/users/2, response: 
+&lt;!DOCTYPE html&gt;&lt;html lang=&quot;en-US&quot;&gt;&lt;head&gt;&lt;title&gt;Just a moment...&lt;/title&gt;&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot;&gt;&lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=Edge&quot;&gt;&lt;meta name=&quot;robots&quot; content=&quot;noindex,nofollow&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,&quot;Helvetica Neue&quot;,Arial,&quot;Noto Sans&quot;,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width &lt;= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+&quot;);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}&lt;/style&gt;&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;main-wrapper&quot; role=&quot;main&quot;&gt;&lt;div class=&quot;main-content&quot;&gt;&lt;noscript&gt;&lt;div class=&quot;h2&quot;&gt;&lt;span id=&quot;challenge-error-text&quot;&gt;Enable JavaScript and cookies to continue&lt;/span&gt;&lt;/div&gt;&lt;/noscript&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c7d92572ff4af76',cH: 'kWQN31Umk23bPk_UqwFtDqgb2DbQADljdoYQ4Z8QsyE-1770076025-1.2.1.1-CeWiEt.2Y3_P1V1DG5ZVkffSKNWhAIxOYGcNmDjVvhKGbOHjmNhRAVh4hSt2CETt',cUPMDTk:&quot;\/api\/users\/2?__cf_chl_tk=06tgJFdp9Y.e4V8mBaV20vOytO5pVthnux1VybUNAas-1770076025-1.0.1.1-z6xFGRv7VScsh65h_wWPh7g.sBS13TYieOUDICA1xM0&quot;,cFPWv: 'b',cITimeS: '1770076025',cTplC:0,cTplV:5,cTplB: '0',fa:&quot;\/api\/users\/2?__cf_chl_f_tk=06tgJFdp9Y.e4V8mBaV20vOytO5pVthnux1VybUNAas-1770076025-1.0.1.1-z6xFGRv7VScsh65h_wWPh7g.sBS13TYieOUDICA1xM0&quot;,md: 'ZYh6N4CTVju9bXd_i6RoFfJDyltDxAIASHIV09CbUBs-1770076025-1.2.1.1-OPmP.XcjB5ubkhPPaF_2EWS951nAyg7qIn3_KyNWeq0E2NOK3TMZHYrtz22lOv3aTulbR2qtAVlh33_4TzFu_j.z2qqIy2fFXsPQa4lRtNqGxXeVqsIrWEgvZeD53qcc4LDPZ9Ui7P39TPecJNpjQz72h.DkLUGVcSD.jKVLBbzbT5A.32WgsZdJ9fUcRzYGSvU1znIZv.0BTWOUftqrfVi6S5_4OSggW_aoRtj.ldECezyvMxIb8aXz0m1f_qslxY8PXyQc4ti7x2dsR4giJMIgqQH5NFOsHGmwDyH0Yx4h5RxQ4P57H0VOzv6Bbu99zUVw5tJeXOCgPNFxSqLR2pmG55vyF_MAayb2aTgKFYUyZbelkIBhGiVSqBxFuqF3SuAgGngrGFKylfAe4r02h7jbXuCj6gOcBhwBrtlXV0ylNo_KiWw2NIPpuzEuW3PkdeFTR_8JdSYuYKg3THN7Se2CeaQObMDxxtnwMRsXm7G7YiktJBnI6_KqiakhyJNyL2AM2KC1hYev5QZrdkkNVcGsMGIV.I9YVuYrOwYwGnNzCo.JBj_sjvg0AbX3bEIQoH79WKYedJx.52h60YEIh1aGB957g5jbfm4oY9CAprlsY7vmnoDxRUbl1rEKQqnKTDwtOZeM8Xjm2J99VNZPOJKXSLeIa0FfwwOUA.J5424OJLpa6HqTwAzMplR78TSoRgvEdfTTt602Aqp00jetZGaHJppkD1Y17o6QJbfJPWgJaRs969JKXkMy7TKuE2s.IHATXZg7rSx4FHC9kUVvUZUfcYKbp7N8JWi8Ptm5PxOYJeUpz443v1khnj3miVmEo4vXB3t53U_i4P19NWTxp1lzUKm2.O6aKhuEoFXsxgdEz.EQgWJpJJOSOV5gag6jL5xnRjWkOsyxCRimZ_qVzN8lnz_UpDtV1VMaFnPQUg3OqbiVQ827uwLf613r8hTF',mdrd: 'EnQ.2LFz8ilHg35kbY3.h5kVAFfndhe4i_BDbmpYKtI-1770076025-1.2.1.1-Xt7Cv7BDUyOlE.NksKKR.6y_0R4fsGJooZoaUl6YnRz7PQr8W4iFfThx3F20jJnVAL0MHz4nYYmhVIcg0RMYkCQ6Eu1f2AH4pKEVb_6eDzAUk0gFEiF644XFSklfMYGw1yVfKExZURcXpa2frAu0FNSPyjzPWyjpE3JSO01eJdDQLchdddkvcL7Xnh0WDJedGqMiUcd016xHcBLVnL9jTLxlQ.C9TthcRRuevyYGTBzn4FbTWaOejRr3D.w6V4T36ksJXVlLICLOkSTDeRx0CmhvDus9YesMj25gPT59xHBg7KHV5dkGXKtyzeGE6RkGYZ6cvocqxzKaJTtPLxWRpVXEmxWp4BUaKHEKiYjzBzgLcrK5115WipA32ly57MXuUTCiEJXZfKkmBl_oNWnoUjNRSg_MKAzcFh35JWkX93TrgmHlgxraz9lBe1yAjgkD34kKCSN_UCKOkc2dg3ZEczFGkTiN516EbIAhpw2S0Zjsp5wbZULCTViDeg2JpdtKaGX7tR_fjC7iTB4wAMGafdZKi42R6CrGJxF88.C6XHBrWMpHssCXqg7HUaivqRU0bUnsVUCr.5FeuzZ_2xcmUQSoLPXwJOawoMTgBHj4GBsVv.9cNvu1uR.SeCMRcQ1AAdP4xwvadl4Nd8r_L8QZcTj481LvGjbePzutFsLgEl4Qo8xKq3gQMpKVS71TOMyJpFt41YCxJv16xxI_b1U2xp0Ez4ygkSNWz6nxkcT7GL3qr0fyE2XTZC1cmacBIFei6SIKYsVfyF2qXtJGzTrL3BvvYi0MV87D2s9bPBSCy0Fa7OsplfAXtGV6V9JQUXqZy1ElyoXwkyHE6zeeyKThghApnSqnSqAcCeG3MBUa8zIqFcp_ybKsg9jh0CBCLvuxaaVOStptDCoNrlwPTOBD8aWoft9Fo4X1VNSyUwZICH6tTWtbOSMvzTtlLyQmsIyyYm9GxDQtHQkm65J77QhVfp3whNJsLTIWLgTojHQvTB7ua6.fm1FDnqkIvqd.T3NI3oZ.P.a02zcyeU__7O1OImFphiBTODO4oEJj.s4wLkpgi9hpaHFDpInCq_nSDWN4dwDQMZechdeoXJdwTAyXMs5.16lswxx08JKtsOEuJYK7AYEWHKW0cLSZGqfvpa_vvnfVNJ.rCCcqpbQ8MNBORXM8hSEzwxd8w0w2Z3K3NDi33xFe1xkPa4Pe73mgD2vI3eTWT_Wk2PNZWsYPj1ay4MkB604cmwbGHbaL.E5fU.uW0XZu005DPaPLvt9K0xzG6op07__jEBLrWEvcaeEcgIquzLdiQPMAMPsvCf4xxwPhz14GrMP1BeNIDXB2ZeAoXgo1NGoyAu.fKlQHIau1GM3PLTYC5VXZSPDUuc07MMUeFzQQphPzVWJCbHMYhaaKMyae_0HomyKxDuU3CLt0w2iT.GL6QE66TMc57JlE5gvBX246KbhnNlFHEPy9ufEFmu4AIkgB.ujoMd_jwgo8Iycb3X0NLaBMpCJ2Z7twZgInZ.p1b_Pq.nVxV7XJPb_83NaKw7Ejp8nxTpC09dBBfantCVxBG8WyVKlrMAeUcYFW4OyT77_0fHwvCClUrDSJlmDzdAptoeLiUDTGL7zS9q8KJNxoE_dT1aRG1YsTCeouBeMwUpItpP41NYyupZLMadLICG6VkmYRSEQyvfSnBGJf6LlESEmuhzVSLhmp.QAEHtxllATBvedRpxr71qjdF_wNGJiFP0yXVfPsDWzzVzc0AGy_4u9DRo5sefuki5IsNnPOqKXYjo90Axu_vmn86jIDVfR54yt.4qww_HlEfN5Cos4NEbfbo.26AR4N.6702InAHX_GGwKiuZscBQeM3mo3kTZjN7E97S8HS34Dce0K0MyufnXPUYqTRgMP0fX5e_dmFK1IL09msYECToTdUo9G8Ru9dm7KrJNYcK0YiUSxvNExgDkkfoJ8uAl_PPNYF3IuJXJI8Pk0o1EyRrsSbnwQVu6A.iC6GmFz9lV0xWAvrv7JXWiu1g_JU4oQHSVU1zcI5cPcNqPz_HDuIq35H2qUcF57YNEpBtK84_5waxdIuBmptrMOW3oQPC3abEwvovnSqdU9MxeMvNGbUYrwGXsPKsjT_d4cuMgWCEwsONDFRBZYoL7sBvKuWx6K2lMv6yogw4O1k3LiXnev7FUGuUlMiok6gTM5i2e_M92S4wq1FMbmBXqeciHRjrk2AnDADloMlZEfFxbNQhY2FonjfKP5zA8yPCEl7z9lN4h.QlJ1tFTQl6YmIdVBSfqi2pnMDD5bfQDlvkVYq2m5vDtOTNhW_McnvffVEPAOZDuryICY3WxX4g0__8wU0rTwabXXLtWbGb9TxjajU27LyeIXp0476bVRsOMjAYlda0_SqNYGqOFdIpJ1DfVPclwp0CrpvVjX9eJ6_d_1Or2PGsQog3PXikOF5PqgFseb2.ELxgzYUWwhcxLmnwCEX9Pbh.mhsib9ou4yUAfTTomt8UD4T0gLKdFKG_DjvGIRWg5r_ZcbJ4NPMdeJmX8Unl2.r_FsuekJ2s3Nzt4yJgHB0lPBSzbi2brnlXY3oTDH6u70BbkTUbQ6Uy4fzaY6T4MaYVVamRx8ed7reB8gPVnJ9qOPRIvNpgQGcRRpdBEtiwFQVOwyk81Zw4ZRzO4r1ScMgtxJkoEY6jXEksjbLFJwDOLtFViJdmmUX84pzCwIOxW7fuMnSdhNnF9K9KGEDZHumZYz.7LMUANOzABB5Jjgx99BJ0K9LcOg0Rz8BgZVd4hrDNruqD9MfnJ8oYc8.NQ0mcOWTFK4LPyO8KhKVkjjzQ1C111mfuVoqtNNhd7MOBpchMuandf3tZcEW.6I_9lmcytfr_wrrcccvPspy7DtjU70Fj2HFKMRlicoR2cAdM_T3LOhpbx69X5RuEtYvFJT__k',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c7d92572ff4af76';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,&quot;\/api\/users\/2?__cf_chl_rt_tk=06tgJFdp9Y.e4V8mBaV20vOytO5pVthnux1VybUNAas-1770076025-1.0.1.1-z6xFGRv7VScsh65h_wWPh7g.sBS13TYieOUDICA1xM0&quot;+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+classpath:reqres/users.feature:29</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-15">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-15" class="collapse collapsable-details">
+        <pre>18:47:18.897 classpath:reqres/users.feature:29
+Then status 204
+status code was: 403, expected: 204, response time in milliseconds: 590, url: https://reqres.in/api/users/2, response: 
+&lt;!DOCTYPE html&gt;&lt;html lang=&quot;en-US&quot;&gt;&lt;head&gt;&lt;title&gt;Just a moment...&lt;/title&gt;&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot;&gt;&lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=Edge&quot;&gt;&lt;meta name=&quot;robots&quot; content=&quot;noindex,nofollow&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,&quot;Helvetica Neue&quot;,Arial,&quot;Noto Sans&quot;,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width &lt;= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+&quot;);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}&lt;/style&gt;&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;main-wrapper&quot; role=&quot;main&quot;&gt;&lt;div class=&quot;main-content&quot;&gt;&lt;noscript&gt;&lt;div class=&quot;h2&quot;&gt;&lt;span id=&quot;challenge-error-text&quot;&gt;Enable JavaScript and cookies to continue&lt;/span&gt;&lt;/div&gt;&lt;/noscript&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c7d92572ff4af76',cH: 'kWQN31Umk23bPk_UqwFtDqgb2DbQADljdoYQ4Z8QsyE-1770076025-1.2.1.1-CeWiEt.2Y3_P1V1DG5ZVkffSKNWhAIxOYGcNmDjVvhKGbOHjmNhRAVh4hSt2CETt',cUPMDTk:&quot;\/api\/users\/2?__cf_chl_tk=06tgJFdp9Y.e4V8mBaV20vOytO5pVthnux1VybUNAas-1770076025-1.0.1.1-z6xFGRv7VScsh65h_wWPh7g.sBS13TYieOUDICA1xM0&quot;,cFPWv: 'b',cITimeS: '1770076025',cTplC:0,cTplV:5,cTplB: '0',fa:&quot;\/api\/users\/2?__cf_chl_f_tk=06tgJFdp9Y.e4V8mBaV20vOytO5pVthnux1VybUNAas-1770076025-1.0.1.1-z6xFGRv7VScsh65h_wWPh7g.sBS13TYieOUDICA1xM0&quot;,md: 'ZYh6N4CTVju9bXd_i6RoFfJDyltDxAIASHIV09CbUBs-1770076025-1.2.1.1-OPmP.XcjB5ubkhPPaF_2EWS951nAyg7qIn3_KyNWeq0E2NOK3TMZHYrtz22lOv3aTulbR2qtAVlh33_4TzFu_j.z2qqIy2fFXsPQa4lRtNqGxXeVqsIrWEgvZeD53qcc4LDPZ9Ui7P39TPecJNpjQz72h.DkLUGVcSD.jKVLBbzbT5A.32WgsZdJ9fUcRzYGSvU1znIZv.0BTWOUftqrfVi6S5_4OSggW_aoRtj.ldECezyvMxIb8aXz0m1f_qslxY8PXyQc4ti7x2dsR4giJMIgqQH5NFOsHGmwDyH0Yx4h5RxQ4P57H0VOzv6Bbu99zUVw5tJeXOCgPNFxSqLR2pmG55vyF_MAayb2aTgKFYUyZbelkIBhGiVSqBxFuqF3SuAgGngrGFKylfAe4r02h7jbXuCj6gOcBhwBrtlXV0ylNo_KiWw2NIPpuzEuW3PkdeFTR_8JdSYuYKg3THN7Se2CeaQObMDxxtnwMRsXm7G7YiktJBnI6_KqiakhyJNyL2AM2KC1hYev5QZrdkkNVcGsMGIV.I9YVuYrOwYwGnNzCo.JBj_sjvg0AbX3bEIQoH79WKYedJx.52h60YEIh1aGB957g5jbfm4oY9CAprlsY7vmnoDxRUbl1rEKQqnKTDwtOZeM8Xjm2J99VNZPOJKXSLeIa0FfwwOUA.J5424OJLpa6HqTwAzMplR78TSoRgvEdfTTt602Aqp00jetZGaHJppkD1Y17o6QJbfJPWgJaRs969JKXkMy7TKuE2s.IHATXZg7rSx4FHC9kUVvUZUfcYKbp7N8JWi8Ptm5PxOYJeUpz443v1khnj3miVmEo4vXB3t53U_i4P19NWTxp1lzUKm2.O6aKhuEoFXsxgdEz.EQgWJpJJOSOV5gag6jL5xnRjWkOsyxCRimZ_qVzN8lnz_UpDtV1VMaFnPQUg3OqbiVQ827uwLf613r8hTF',mdrd: 'EnQ.2LFz8ilHg35kbY3.h5kVAFfndhe4i_BDbmpYKtI-1770076025-1.2.1.1-Xt7Cv7BDUyOlE.NksKKR.6y_0R4fsGJooZoaUl6YnRz7PQr8W4iFfThx3F20jJnVAL0MHz4nYYmhVIcg0RMYkCQ6Eu1f2AH4pKEVb_6eDzAUk0gFEiF644XFSklfMYGw1yVfKExZURcXpa2frAu0FNSPyjzPWyjpE3JSO01eJdDQLchdddkvcL7Xnh0WDJedGqMiUcd016xHcBLVnL9jTLxlQ.C9TthcRRuevyYGTBzn4FbTWaOejRr3D.w6V4T36ksJXVlLICLOkSTDeRx0CmhvDus9YesMj25gPT59xHBg7KHV5dkGXKtyzeGE6RkGYZ6cvocqxzKaJTtPLxWRpVXEmxWp4BUaKHEKiYjzBzgLcrK5115WipA32ly57MXuUTCiEJXZfKkmBl_oNWnoUjNRSg_MKAzcFh35JWkX93TrgmHlgxraz9lBe1yAjgkD34kKCSN_UCKOkc2dg3ZEczFGkTiN516EbIAhpw2S0Zjsp5wbZULCTViDeg2JpdtKaGX7tR_fjC7iTB4wAMGafdZKi42R6CrGJxF88.C6XHBrWMpHssCXqg7HUaivqRU0bUnsVUCr.5FeuzZ_2xcmUQSoLPXwJOawoMTgBHj4GBsVv.9cNvu1uR.SeCMRcQ1AAdP4xwvadl4Nd8r_L8QZcTj481LvGjbePzutFsLgEl4Qo8xKq3gQMpKVS71TOMyJpFt41YCxJv16xxI_b1U2xp0Ez4ygkSNWz6nxkcT7GL3qr0fyE2XTZC1cmacBIFei6SIKYsVfyF2qXtJGzTrL3BvvYi0MV87D2s9bPBSCy0Fa7OsplfAXtGV6V9JQUXqZy1ElyoXwkyHE6zeeyKThghApnSqnSqAcCeG3MBUa8zIqFcp_ybKsg9jh0CBCLvuxaaVOStptDCoNrlwPTOBD8aWoft9Fo4X1VNSyUwZICH6tTWtbOSMvzTtlLyQmsIyyYm9GxDQtHQkm65J77QhVfp3whNJsLTIWLgTojHQvTB7ua6.fm1FDnqkIvqd.T3NI3oZ.P.a02zcyeU__7O1OImFphiBTODO4oEJj.s4wLkpgi9hpaHFDpInCq_nSDWN4dwDQMZechdeoXJdwTAyXMs5.16lswxx08JKtsOEuJYK7AYEWHKW0cLSZGqfvpa_vvnfVNJ.rCCcqpbQ8MNBORXM8hSEzwxd8w0w2Z3K3NDi33xFe1xkPa4Pe73mgD2vI3eTWT_Wk2PNZWsYPj1ay4MkB604cmwbGHbaL.E5fU.uW0XZu005DPaPLvt9K0xzG6op07__jEBLrWEvcaeEcgIquzLdiQPMAMPsvCf4xxwPhz14GrMP1BeNIDXB2ZeAoXgo1NGoyAu.fKlQHIau1GM3PLTYC5VXZSPDUuc07MMUeFzQQphPzVWJCbHMYhaaKMyae_0HomyKxDuU3CLt0w2iT.GL6QE66TMc57JlE5gvBX246KbhnNlFHEPy9ufEFmu4AIkgB.ujoMd_jwgo8Iycb3X0NLaBMpCJ2Z7twZgInZ.p1b_Pq.nVxV7XJPb_83NaKw7Ejp8nxTpC09dBBfantCVxBG8WyVKlrMAeUcYFW4OyT77_0fHwvCClUrDSJlmDzdAptoeLiUDTGL7zS9q8KJNxoE_dT1aRG1YsTCeouBeMwUpItpP41NYyupZLMadLICG6VkmYRSEQyvfSnBGJf6LlESEmuhzVSLhmp.QAEHtxllATBvedRpxr71qjdF_wNGJiFP0yXVfPsDWzzVzc0AGy_4u9DRo5sefuki5IsNnPOqKXYjo90Axu_vmn86jIDVfR54yt.4qww_HlEfN5Cos4NEbfbo.26AR4N.6702InAHX_GGwKiuZscBQeM3mo3kTZjN7E97S8HS34Dce0K0MyufnXPUYqTRgMP0fX5e_dmFK1IL09msYECToTdUo9G8Ru9dm7KrJNYcK0YiUSxvNExgDkkfoJ8uAl_PPNYF3IuJXJI8Pk0o1EyRrsSbnwQVu6A.iC6GmFz9lV0xWAvrv7JXWiu1g_JU4oQHSVU1zcI5cPcNqPz_HDuIq35H2qUcF57YNEpBtK84_5waxdIuBmptrMOW3oQPC3abEwvovnSqdU9MxeMvNGbUYrwGXsPKsjT_d4cuMgWCEwsONDFRBZYoL7sBvKuWx6K2lMv6yogw4O1k3LiXnev7FUGuUlMiok6gTM5i2e_M92S4wq1FMbmBXqeciHRjrk2AnDADloMlZEfFxbNQhY2FonjfKP5zA8yPCEl7z9lN4h.QlJ1tFTQl6YmIdVBSfqi2pnMDD5bfQDlvkVYq2m5vDtOTNhW_McnvffVEPAOZDuryICY3WxX4g0__8wU0rTwabXXLtWbGb9TxjajU27LyeIXp0476bVRsOMjAYlda0_SqNYGqOFdIpJ1DfVPclwp0CrpvVjX9eJ6_d_1Or2PGsQog3PXikOF5PqgFseb2.ELxgzYUWwhcxLmnwCEX9Pbh.mhsib9ou4yUAfTTomt8UD4T0gLKdFKG_DjvGIRWg5r_ZcbJ4NPMdeJmX8Unl2.r_FsuekJ2s3Nzt4yJgHB0lPBSzbi2brnlXY3oTDH6u70BbkTUbQ6Uy4fzaY6T4MaYVVamRx8ed7reB8gPVnJ9qOPRIvNpgQGcRRpdBEtiwFQVOwyk81Zw4ZRzO4r1ScMgtxJkoEY6jXEksjbLFJwDOLtFViJdmmUX84pzCwIOxW7fuMnSdhNnF9K9KGEDZHumZYz.7LMUANOzABB5Jjgx99BJ0K9LcOg0Rz8BgZVd4hrDNruqD9MfnJ8oYc8.NQ0mcOWTFK4LPyO8KhKVkjjzQ1C111mfuVoqtNNhd7MOBpchMuandf3tZcEW.6I_9lmcytfr_wrrcccvPspy7DtjU70Fj2HFKMRlicoR2cAdM_T3LOhpbx69X5RuEtYvFJT__k',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c7d92572ff4af76';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,&quot;\/api\/users\/2?__cf_chl_rt_tk=06tgJFdp9Y.e4V8mBaV20vOytO5pVthnux1VybUNAas-1770076025-1.0.1.1-z6xFGRv7VScsh65h_wWPh7g.sBS13TYieOUDICA1xM0&quot;+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+classpath:reqres/users.feature:29
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+<div class="element">
+    <div class="indention">
+      <b>Feature:</b>
+      <a href="report-feature_1453165826.html">reqres/users.feature</a>
+    </div>
+
+
+<div class="tags indention">
+    <b>Tags:</b>
+       <a href="report-tag_3182320184.html">@positive</a>
+       <a href="report-tag_1156492554.html">@verifyDeletedUser</a>
+       <a href="report-tag_2178655105.html">@reqres</a>
+</div>
+
+
+  <span class="lead-duration duration">0.560</span>
+
+
+  <span data-toggle="collapse" class=" collapsable-control" data-target="#element-16">
+
+<div class="brief failed">
+  <span class="keyword indention">Scenario</span>
+  <span class="name">Consultar lista y verificar que usuario eliminado no existe</span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </span>
+  <div class="description indention"></div>
+
+  <div id="element-16" class="collapse collapsable-details  in ">
+
+
+
+
+
+<div class="steps inner-level">
+  <div data-toggle="collapse" class=" collapsable-control" data-target="#steps-17">
+
+<div class="brief failed">
+  <span class="keyword indention">Steps</span>
+  <span class="name"></span>
+
+
+     <i class="chevron fa fa-fw"></i>
+</div>
+
+  </div>
+
+  <div id="steps-17" class="inner-level collapse collapsable-details  in ">
+      <div class="step">
+          <div class="comment indention"># Paso 1: Eliminar el usuario</div>
+
+
+<div class="brief step-name-Given passed">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/users', testData.deleteUserId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When passed">
+  <span class="keyword indention">When</span>
+  <span class="name">method DELETE</span>
+
+  <span class="lead-duration duration">0.559</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-18">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-18" class="collapse collapsable-details">
+        <pre>18:47:18.910 request:
+1 &gt; DELETE https://reqres.in/api/users/2
+1 &gt; Host: reqres.in
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+18:47:19.466 response time in milliseconds: 555
+1 &lt; 403
+1 &lt; Date: Mon, 02 Feb 2026 23:47:06 GMT
+1 &lt; Content-Type: text/html; charset=UTF-8
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: close
+1 &lt; accept-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+1 &lt; cf-mitigated: challenge
+1 &lt; critical-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+1 &lt; cross-origin-embedder-policy: require-corp
+1 &lt; cross-origin-opener-policy: same-origin
+1 &lt; cross-origin-resource-policy: same-origin
+1 &lt; origin-agent-cluster: ?1
+1 &lt; permissions-policy: accelerometer=(),browsing-topics=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),interest-cohort=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=()
+1 &lt; referrer-policy: same-origin
+1 &lt; server-timing: chlray;desc=&quot;9c7d925adcf864e3&quot;
+1 &lt; x-content-type-options: nosniff
+1 &lt; x-frame-options: SAMEORIGIN
+1 &lt; Cache-Control: private, max-age=0, no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+1 &lt; Expires: Thu, 01 Jan 1970 00:00:01 GMT
+1 &lt; Report-To: {&quot;endpoints&quot;:[{&quot;url&quot;:&quot;https:\/\/a.nel.cloudflare.com\/report\/v4?s=jAiCUJU5MccJAgYH2MtvgJWLJPr0O%2FYD%2BHCILTvSiiMS8d6Mv1leO%2BtD%2Bomvc9dNb9iTOFmz5ADJWnRCi%2BIeYhTsqhh0t4KVoqUdS028djsVuPmbi4g%2BUb0Vcg%3D%3D&quot;}],&quot;group&quot;:&quot;cf-nel&quot;,&quot;max_age&quot;:604800}
+1 &lt; NEL: {&quot;success_fraction&quot;:0,&quot;report_to&quot;:&quot;cf-nel&quot;,&quot;max_age&quot;:604800}
+1 &lt; Vary: Accept-Encoding
+1 &lt; Server: cloudflare
+1 &lt; CF-RAY: 9c7d925adcf864e3-ATL
+&lt;!DOCTYPE html&gt;&lt;html lang=&quot;en-US&quot;&gt;&lt;head&gt;&lt;title&gt;Just a moment...&lt;/title&gt;&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot;&gt;&lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=Edge&quot;&gt;&lt;meta name=&quot;robots&quot; content=&quot;noindex,nofollow&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,&quot;Helvetica Neue&quot;,Arial,&quot;Noto Sans&quot;,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width &lt;= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+&quot;);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}&lt;/style&gt;&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;main-wrapper&quot; role=&quot;main&quot;&gt;&lt;div class=&quot;main-content&quot;&gt;&lt;noscript&gt;&lt;div class=&quot;h2&quot;&gt;&lt;span id=&quot;challenge-error-text&quot;&gt;Enable JavaScript and cookies to continue&lt;/span&gt;&lt;/div&gt;&lt;/noscript&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c7d925adcf864e3',cH: 'bimIozMtkq5gYERU34j8U228jNIIBNTgeczEvjITmfQ-1770076026-1.2.1.1-aObrgX3Xi6uN5pJXbN9JWx.gL0sJEH15sWcWj7StMORcnuLwL1mXJ_Vct8_HSTRN',cUPMDTk:&quot;\/api\/users\/2?__cf_chl_tk=mgKTZUAEH.ioE2.tiW4sjSNYidj62GctbRDaIqsAtrQ-1770076026-1.0.1.1-oqNIFSnyERAhgtwySOjZSFbKO7VofA7bIuudZpIhH6M&quot;,cFPWv: 'b',cITimeS: '1770076026',cTplC:0,cTplV:5,cTplB: '0',fa:&quot;\/api\/users\/2?__cf_chl_f_tk=mgKTZUAEH.ioE2.tiW4sjSNYidj62GctbRDaIqsAtrQ-1770076026-1.0.1.1-oqNIFSnyERAhgtwySOjZSFbKO7VofA7bIuudZpIhH6M&quot;,md: 'vZThzQeyAQBpAeWxQwDWvLsmOc4XXjNyD8LQ1NP9nbU-1770076026-1.2.1.1-803TU2u0bshqF_NWfsvaYN37013Vm5YCmI3COAO0LFFFxAxWCIQXkAMpq2unSgMjdbt2WN4wfYGCzvkDGJBDpCJ82jIsqymGgO1U16k.Of1tMHMLo5UuAis6Az7t2WegrOTP2kxrF3bOszhx_oCdksEPvpcQubWHRcDZ0rErvghfAfVbqAMuvW3IuGVCwCgcwYVRpzFwzXj.vfYxZX1ClhIL21OX4hOgVxzLy70fKX7pdir9RZ5hkX0C155a8AoEVTygC7Vv22jjRHf2xJz.yR9Agy2Fv_nJip8SKQObE_HBW8HXjofhcvZlbRsWv2utFGwQ1E.okB2AadyERojbjYR3s.ct77zYmb309_8soD1fZuBIZXaiaPNaj14wWdwwLK_3MhJjeeAj8c0vKZiVLhH2.8sItk0pS5zV2UCCiL0lYNCU6_IMZDQRx6YDkXMZqwZmQdrSNrnTL8x6B4fuEN0S_3LtcBteFT1DaIDrP4F8CkDvs7DDT8Z4CDSpHPr2GganQekbnb.HTfJtvV5uZTsA_xGHoeice9chpQUfYlX06B707LkL2xcx__QKBBcin.6UcVvIJQiLpCSuZQX02lNg4f557gDOXlmFJNdw5yNEPkLdl_eKMdH4kWlN3mz_FXvQ8pMBKtMdj3ihwUjKOgOKA9gIyhQ3ajLou.aqLtUWmuGjMxGke0RnicTQn1W1wKGmOy_N5JaX7GX0YTIWVO.PrPOApYDUhUGK7peEW_dUtmJH6GmLYMg291vwA0_ONKhlSec2eJ4uzLEBXr9rOfcX3zVphLG18FCXfL9KjFJwo69cx.dU1a8uT55ikA.vtVnLTNQ95AQtFfrHUKie.QLh_zzCpVAODH8CtfLV3WMUaqYE_APJx7isxOXnx6er1qA2BewAI4P2Dlo3QoLDARdeWvDGOP1poeeborHkIEYqrG4s18m5j4o6javJb1KW',mdrd: '.K3.K7SjiYLGHkLqXsCYO9leNaPphyAP3N0brLEFYdg-1770076026-1.2.1.1-_mvaDOXJxBPtQzTT13DgDCAEDMty0UnmBzYpIOVtujwr5kvsTDc5spPHSMsDD48jyOrZ_0m3ec7kmzWa3v5NuE8lm_YVE9adOygVCZZ3kAMwiQuK8.9.Jx3au2iEWobjV73sWvT.8sAzP4NI2DqnHeOSpAKD3dMEUSe5GRX51OgbisdEiifF.ezd_5ItYKP.AwLMo3QlLchDDrE9Zg_CDF2h58uDloitB8Q65U78NA18rQ5SaLJpMra6nVgP6ELPxZPqpe__hvhGQASB51mAJ7WmknF3tD2_kMGQBxXYfXJQ7VF4XF6aWbfTXSY9iO3PtjoOyGXs1_vbdf3qGGMw2JHB9hB8OxVXB0e.aDhA3unGNvYbjWUzaRc91GLqg6Y18IcI44i9fI4.mDDdQvpwmRbdgi7iGrllJmdGCWIUhIY2JmqRPbiYnKnATVECS.fCwx06uODwC5Q2FrqvdsDSzBfuACvRhli.cczWIhk00tn6LXuY9acO9UhlO6aYXmr8s3Nqo9qwmYtznJsKfG_WGdxanWAS7_W6.8riVYlOIBPejHXafWU5sfw.fpGrZtaTnlcMYACzMaa2mkpQCh6XdTc7WkPJsJxATQYOINI53z177rL5_yty9jj9oLmN4Cl44YG0nvUybnUYRalR3KJ26QnzSTGK5HvskCDxn.KAgGFHeYHdtWIDNsFPP8EpJoNVQHApplMfY8lXrnGfGVmxNcdLi.3urm3G3VHE4hJoUoXil9bl2iCBKf9CCUC_AP2cGbDCgyJ.c0OFanOA4Tu.08zVA.WjJb.JLA7XZdkrYVzDb6J9nV.4JAf0PxhLFsbg5DJgm0jYvF5EZfTj0oZlfRyojoKG.OJUoNgbP7EGgkj0J6jL2uigxaiMXpMbTUcHZUuE5txgy_3xvm0uiwwERL8SR_2coIGPonXlEb.EIhyIOLvB1XUGf7bGCWcFBF8FRxYKkZicKsxkl6nAr5mxoIRCg0BLd3iErffzmKRocC8QlIB3GzHnXBLpxA0UuzHcRTEmWK7fh2Kk2bukooJrXblHNdSO5rFcpf5b_4b1uFTCuuka7aqle4Cz8YHtY16TLUeOB5pKAIlZ0N2ylJH3yisEzRLqKl7xDYC.yLKaCLINGolQNEKWAWdSMrCZUgd5y3s45_zd887hr5FbPyYEJ_csMFvoWK6VfUedc28fKxVZ_1QiCO2b.L_4idCamH6bip5IbvjAz25sdWLxioft1fB9KyB22WyUFrr3MVxLAVW5uTy95gQiyzVNTqxjTQLAsgyEGcLL..Yt3SUJ2458IB6fdVYIk5HsLlDPHzh_OCTTSz.hXm9U68x1yi81s68RwtN7h_6a_LX8CpaJXsoLrf25r9KnLdFS6jTEEvdTYv.2IuYXwnnydJL.y2KVs8H6i4W3MbudzrY_V43l2SlFZrUoM7M9F1EKG.KyOD9ZwwiU9eXIYrIxrbaM9N73W3Q8OSH_xNCxb8MwwNlFva8Vb_OViDogYBSwTgB9D0UnC8vw5_mDYN1frIVDDaC8rViZsGUaUGhH3ZN3yt6PyaKfGJFNUEjLY3926KDrfqxLRtpwbOSRtspMKtgkWJHhMoheucmwhdjXQxPhFv_EwBA28FsMN.Ja_PBcJsHKf8B1_emCyLsgDBjhsnfFyMp8dLn6gaY3LsOGYCGvnCd7z9F3zmeIQxT6m5Lot2oNKinguwGnqxcNBxA27OwR2xDzwGP4UUm24nra0bQyNiGBgBQjtUdl_HMgKwstrjfxFd6LeVDNU5iL_EcHFyCjfHUTbxvceMUhD7k5O7aXq31aR22OH5NxykGn7g5Eoojj1nlnp9oQ.KRA5LlWLBLV30s.9oxlP0fS1VLiL43Y1OCgRaFI84ql2hgNK3rDcODX_2AHE2W4sjBQg5ReW1OSKTewZu5XmpNFmbPKS7VNq4hn23RNBhzhp_JLsAftTfDtADvk59tUEgxvNzS9hBOzT9ZGZj0LDTlhkhx8QwnBmRr22rZSOB6A5IAI.5YLDlXHQuczZT8i8sbUvtv8oRpXBvyZNRI0dvi5Mj7jNQ_RQ.jLPbM7Qo2joP041pqmNdiFOoTBhwc28PduowpzE2tN6Jub3ICvyDFuIOfsOQkRyE2FVA5QgMvZnHA8lGTIlQDaqjIQwMNUEOPYRKXB7ygvCb0CfAshmSyHa5Myn69.Zay8JwL6eHTeoHcxmieTxIAM9YubnPP9c5PTmGGYLpQhnJK5fQn0mLH5hvIVyceg2mx9U5tJN8nSA1Lh8NuUE.wrcPrRH.YmuZwGGNKhNZgAawKSHWog5.Pmzm6_O6ju8_DsnU2hmrsJEKt69TEQiiOqVT_XxEvuifEm.8FuuOM7bcZ.Lhlr5fbKSVmWyUB9JwodaKkpprhIDUfA7mUi43zwZ4ioBHgo5j6BKo8nKdhMxAH0pEvnc311IpSX42htwAHx20uSB.FzvAxW7ZlaiV8uwE1xltdfPSC11UJWFI19SXsRUXY_WZpUH4jYIBPFqaAmqpxgFJ7tKDPj.kl8AVH_VCoFps99zL8dRZsdtCsmJfOX6GlbRdXvoYlprjeg0b2_0B.VfDYfobgnFjP3YMr12.DhTfEUBBvMgHyd2hwYccUmR9dr8JKP8opnQWoT8vpWUNMKr4wIRBE0mir8a4enm8zpTPKBo.I.usRKpYhoFU5pnZdZg4eEq7WbiDaoX39016gs02w3eHMiQkJxY4OgXbyDTKJ1lmZgktwmhBDkstqL0W8.8jke8CE9vX3PRDTK0i77bHcGt9xYX8RTAUf6AiafWNUpRitErisnyL.eHxI6_nM9pukpdpgGaJYHqr2GEl4SlCMNKZY2_vUIzXdipwviE5NuGd2rV1sdga2H1v.8Wf95ukxp5P.PkBMkyL95tlyfVLluRVMYGsqkvXFbYVm4viV9eTnd0A4VNy32otCE4WxQOF0cQeDggKhZjx0RlJ443Q',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c7d925adcf864e3';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,&quot;\/api\/users\/2?__cf_chl_rt_tk=mgKTZUAEH.ioE2.tiW4sjSNYidj62GctbRDaIqsAtrQ-1770076026-1.0.1.1-oqNIFSnyERAhgtwySOjZSFbKO7VofA7bIuudZpIhH6M&quot;+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then failed">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 204</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="message indention">
+      <div data-toggle="collapse" class=" collapsable-control" data-target="#msg-19">
+          <a>status</a>
+      </div>
+      <div id="msg-19" class="collapse collapsable-details  in ">
+        <pre>status code was: 403, expected: 204, response time in milliseconds: 555, url: https://reqres.in/api/users/2, response: 
+&lt;!DOCTYPE html&gt;&lt;html lang=&quot;en-US&quot;&gt;&lt;head&gt;&lt;title&gt;Just a moment...&lt;/title&gt;&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot;&gt;&lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=Edge&quot;&gt;&lt;meta name=&quot;robots&quot; content=&quot;noindex,nofollow&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,&quot;Helvetica Neue&quot;,Arial,&quot;Noto Sans&quot;,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width &lt;= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+&quot;);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}&lt;/style&gt;&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;main-wrapper&quot; role=&quot;main&quot;&gt;&lt;div class=&quot;main-content&quot;&gt;&lt;noscript&gt;&lt;div class=&quot;h2&quot;&gt;&lt;span id=&quot;challenge-error-text&quot;&gt;Enable JavaScript and cookies to continue&lt;/span&gt;&lt;/div&gt;&lt;/noscript&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c7d925adcf864e3',cH: 'bimIozMtkq5gYERU34j8U228jNIIBNTgeczEvjITmfQ-1770076026-1.2.1.1-aObrgX3Xi6uN5pJXbN9JWx.gL0sJEH15sWcWj7StMORcnuLwL1mXJ_Vct8_HSTRN',cUPMDTk:&quot;\/api\/users\/2?__cf_chl_tk=mgKTZUAEH.ioE2.tiW4sjSNYidj62GctbRDaIqsAtrQ-1770076026-1.0.1.1-oqNIFSnyERAhgtwySOjZSFbKO7VofA7bIuudZpIhH6M&quot;,cFPWv: 'b',cITimeS: '1770076026',cTplC:0,cTplV:5,cTplB: '0',fa:&quot;\/api\/users\/2?__cf_chl_f_tk=mgKTZUAEH.ioE2.tiW4sjSNYidj62GctbRDaIqsAtrQ-1770076026-1.0.1.1-oqNIFSnyERAhgtwySOjZSFbKO7VofA7bIuudZpIhH6M&quot;,md: 'vZThzQeyAQBpAeWxQwDWvLsmOc4XXjNyD8LQ1NP9nbU-1770076026-1.2.1.1-803TU2u0bshqF_NWfsvaYN37013Vm5YCmI3COAO0LFFFxAxWCIQXkAMpq2unSgMjdbt2WN4wfYGCzvkDGJBDpCJ82jIsqymGgO1U16k.Of1tMHMLo5UuAis6Az7t2WegrOTP2kxrF3bOszhx_oCdksEPvpcQubWHRcDZ0rErvghfAfVbqAMuvW3IuGVCwCgcwYVRpzFwzXj.vfYxZX1ClhIL21OX4hOgVxzLy70fKX7pdir9RZ5hkX0C155a8AoEVTygC7Vv22jjRHf2xJz.yR9Agy2Fv_nJip8SKQObE_HBW8HXjofhcvZlbRsWv2utFGwQ1E.okB2AadyERojbjYR3s.ct77zYmb309_8soD1fZuBIZXaiaPNaj14wWdwwLK_3MhJjeeAj8c0vKZiVLhH2.8sItk0pS5zV2UCCiL0lYNCU6_IMZDQRx6YDkXMZqwZmQdrSNrnTL8x6B4fuEN0S_3LtcBteFT1DaIDrP4F8CkDvs7DDT8Z4CDSpHPr2GganQekbnb.HTfJtvV5uZTsA_xGHoeice9chpQUfYlX06B707LkL2xcx__QKBBcin.6UcVvIJQiLpCSuZQX02lNg4f557gDOXlmFJNdw5yNEPkLdl_eKMdH4kWlN3mz_FXvQ8pMBKtMdj3ihwUjKOgOKA9gIyhQ3ajLou.aqLtUWmuGjMxGke0RnicTQn1W1wKGmOy_N5JaX7GX0YTIWVO.PrPOApYDUhUGK7peEW_dUtmJH6GmLYMg291vwA0_ONKhlSec2eJ4uzLEBXr9rOfcX3zVphLG18FCXfL9KjFJwo69cx.dU1a8uT55ikA.vtVnLTNQ95AQtFfrHUKie.QLh_zzCpVAODH8CtfLV3WMUaqYE_APJx7isxOXnx6er1qA2BewAI4P2Dlo3QoLDARdeWvDGOP1poeeborHkIEYqrG4s18m5j4o6javJb1KW',mdrd: '.K3.K7SjiYLGHkLqXsCYO9leNaPphyAP3N0brLEFYdg-1770076026-1.2.1.1-_mvaDOXJxBPtQzTT13DgDCAEDMty0UnmBzYpIOVtujwr5kvsTDc5spPHSMsDD48jyOrZ_0m3ec7kmzWa3v5NuE8lm_YVE9adOygVCZZ3kAMwiQuK8.9.Jx3au2iEWobjV73sWvT.8sAzP4NI2DqnHeOSpAKD3dMEUSe5GRX51OgbisdEiifF.ezd_5ItYKP.AwLMo3QlLchDDrE9Zg_CDF2h58uDloitB8Q65U78NA18rQ5SaLJpMra6nVgP6ELPxZPqpe__hvhGQASB51mAJ7WmknF3tD2_kMGQBxXYfXJQ7VF4XF6aWbfTXSY9iO3PtjoOyGXs1_vbdf3qGGMw2JHB9hB8OxVXB0e.aDhA3unGNvYbjWUzaRc91GLqg6Y18IcI44i9fI4.mDDdQvpwmRbdgi7iGrllJmdGCWIUhIY2JmqRPbiYnKnATVECS.fCwx06uODwC5Q2FrqvdsDSzBfuACvRhli.cczWIhk00tn6LXuY9acO9UhlO6aYXmr8s3Nqo9qwmYtznJsKfG_WGdxanWAS7_W6.8riVYlOIBPejHXafWU5sfw.fpGrZtaTnlcMYACzMaa2mkpQCh6XdTc7WkPJsJxATQYOINI53z177rL5_yty9jj9oLmN4Cl44YG0nvUybnUYRalR3KJ26QnzSTGK5HvskCDxn.KAgGFHeYHdtWIDNsFPP8EpJoNVQHApplMfY8lXrnGfGVmxNcdLi.3urm3G3VHE4hJoUoXil9bl2iCBKf9CCUC_AP2cGbDCgyJ.c0OFanOA4Tu.08zVA.WjJb.JLA7XZdkrYVzDb6J9nV.4JAf0PxhLFsbg5DJgm0jYvF5EZfTj0oZlfRyojoKG.OJUoNgbP7EGgkj0J6jL2uigxaiMXpMbTUcHZUuE5txgy_3xvm0uiwwERL8SR_2coIGPonXlEb.EIhyIOLvB1XUGf7bGCWcFBF8FRxYKkZicKsxkl6nAr5mxoIRCg0BLd3iErffzmKRocC8QlIB3GzHnXBLpxA0UuzHcRTEmWK7fh2Kk2bukooJrXblHNdSO5rFcpf5b_4b1uFTCuuka7aqle4Cz8YHtY16TLUeOB5pKAIlZ0N2ylJH3yisEzRLqKl7xDYC.yLKaCLINGolQNEKWAWdSMrCZUgd5y3s45_zd887hr5FbPyYEJ_csMFvoWK6VfUedc28fKxVZ_1QiCO2b.L_4idCamH6bip5IbvjAz25sdWLxioft1fB9KyB22WyUFrr3MVxLAVW5uTy95gQiyzVNTqxjTQLAsgyEGcLL..Yt3SUJ2458IB6fdVYIk5HsLlDPHzh_OCTTSz.hXm9U68x1yi81s68RwtN7h_6a_LX8CpaJXsoLrf25r9KnLdFS6jTEEvdTYv.2IuYXwnnydJL.y2KVs8H6i4W3MbudzrY_V43l2SlFZrUoM7M9F1EKG.KyOD9ZwwiU9eXIYrIxrbaM9N73W3Q8OSH_xNCxb8MwwNlFva8Vb_OViDogYBSwTgB9D0UnC8vw5_mDYN1frIVDDaC8rViZsGUaUGhH3ZN3yt6PyaKfGJFNUEjLY3926KDrfqxLRtpwbOSRtspMKtgkWJHhMoheucmwhdjXQxPhFv_EwBA28FsMN.Ja_PBcJsHKf8B1_emCyLsgDBjhsnfFyMp8dLn6gaY3LsOGYCGvnCd7z9F3zmeIQxT6m5Lot2oNKinguwGnqxcNBxA27OwR2xDzwGP4UUm24nra0bQyNiGBgBQjtUdl_HMgKwstrjfxFd6LeVDNU5iL_EcHFyCjfHUTbxvceMUhD7k5O7aXq31aR22OH5NxykGn7g5Eoojj1nlnp9oQ.KRA5LlWLBLV30s.9oxlP0fS1VLiL43Y1OCgRaFI84ql2hgNK3rDcODX_2AHE2W4sjBQg5ReW1OSKTewZu5XmpNFmbPKS7VNq4hn23RNBhzhp_JLsAftTfDtADvk59tUEgxvNzS9hBOzT9ZGZj0LDTlhkhx8QwnBmRr22rZSOB6A5IAI.5YLDlXHQuczZT8i8sbUvtv8oRpXBvyZNRI0dvi5Mj7jNQ_RQ.jLPbM7Qo2joP041pqmNdiFOoTBhwc28PduowpzE2tN6Jub3ICvyDFuIOfsOQkRyE2FVA5QgMvZnHA8lGTIlQDaqjIQwMNUEOPYRKXB7ygvCb0CfAshmSyHa5Myn69.Zay8JwL6eHTeoHcxmieTxIAM9YubnPP9c5PTmGGYLpQhnJK5fQn0mLH5hvIVyceg2mx9U5tJN8nSA1Lh8NuUE.wrcPrRH.YmuZwGGNKhNZgAawKSHWog5.Pmzm6_O6ju8_DsnU2hmrsJEKt69TEQiiOqVT_XxEvuifEm.8FuuOM7bcZ.Lhlr5fbKSVmWyUB9JwodaKkpprhIDUfA7mUi43zwZ4ioBHgo5j6BKo8nKdhMxAH0pEvnc311IpSX42htwAHx20uSB.FzvAxW7ZlaiV8uwE1xltdfPSC11UJWFI19SXsRUXY_WZpUH4jYIBPFqaAmqpxgFJ7tKDPj.kl8AVH_VCoFps99zL8dRZsdtCsmJfOX6GlbRdXvoYlprjeg0b2_0B.VfDYfobgnFjP3YMr12.DhTfEUBBvMgHyd2hwYccUmR9dr8JKP8opnQWoT8vpWUNMKr4wIRBE0mir8a4enm8zpTPKBo.I.usRKpYhoFU5pnZdZg4eEq7WbiDaoX39016gs02w3eHMiQkJxY4OgXbyDTKJ1lmZgktwmhBDkstqL0W8.8jke8CE9vX3PRDTK0i77bHcGt9xYX8RTAUf6AiafWNUpRitErisnyL.eHxI6_nM9pukpdpgGaJYHqr2GEl4SlCMNKZY2_vUIzXdipwviE5NuGd2rV1sdga2H1v.8Wf95ukxp5P.PkBMkyL95tlyfVLluRVMYGsqkvXFbYVm4viV9eTnd0A4VNy32otCE4WxQOF0cQeDggKhZjx0RlJ443Q',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c7d925adcf864e3';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,&quot;\/api\/users\/2?__cf_chl_rt_tk=mgKTZUAEH.ioE2.tiW4sjSNYidj62GctbRDaIqsAtrQ-1770076026-1.0.1.1-oqNIFSnyERAhgtwySOjZSFbKO7VofA7bIuudZpIhH6M&quot;+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+classpath:reqres/users.feature:36</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-20">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-20" class="collapse collapsable-details">
+        <pre>18:47:19.469 classpath:reqres/users.feature:36
+Then status 204
+status code was: 403, expected: 204, response time in milliseconds: 555, url: https://reqres.in/api/users/2, response: 
+&lt;!DOCTYPE html&gt;&lt;html lang=&quot;en-US&quot;&gt;&lt;head&gt;&lt;title&gt;Just a moment...&lt;/title&gt;&lt;meta http-equiv=&quot;Content-Type&quot; content=&quot;text/html; charset=UTF-8&quot;&gt;&lt;meta http-equiv=&quot;X-UA-Compatible&quot; content=&quot;IE=Edge&quot;&gt;&lt;meta name=&quot;robots&quot; content=&quot;noindex,nofollow&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;style&gt;*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,&quot;Helvetica Neue&quot;,Arial,&quot;Noto Sans&quot;,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width &lt;= 720px){.main-content{margin-top:4rem}}.h2{line-height:2.25rem;font-size:1.5rem;font-weight:500}@media (width &lt;= 720px){.h2{line-height:1.5rem;font-size:1.25rem}}#challenge-error-text{background-image:url(&quot;data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+&quot;);background-repeat:no-repeat;background-size:contain;padding-left:34px}@media (prefers-color-scheme: dark){body{background-color:#222;color:#d9d9d9}}&lt;/style&gt;&lt;meta http-equiv=&quot;refresh&quot; content=&quot;360&quot;&gt;&lt;/head&gt;&lt;body&gt;&lt;div class=&quot;main-wrapper&quot; role=&quot;main&quot;&gt;&lt;div class=&quot;main-content&quot;&gt;&lt;noscript&gt;&lt;div class=&quot;h2&quot;&gt;&lt;span id=&quot;challenge-error-text&quot;&gt;Enable JavaScript and cookies to continue&lt;/span&gt;&lt;/div&gt;&lt;/noscript&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;(function(){window._cf_chl_opt = {cvId: '3',cZone: 'reqres.in',cType: 'managed',cRay: '9c7d925adcf864e3',cH: 'bimIozMtkq5gYERU34j8U228jNIIBNTgeczEvjITmfQ-1770076026-1.2.1.1-aObrgX3Xi6uN5pJXbN9JWx.gL0sJEH15sWcWj7StMORcnuLwL1mXJ_Vct8_HSTRN',cUPMDTk:&quot;\/api\/users\/2?__cf_chl_tk=mgKTZUAEH.ioE2.tiW4sjSNYidj62GctbRDaIqsAtrQ-1770076026-1.0.1.1-oqNIFSnyERAhgtwySOjZSFbKO7VofA7bIuudZpIhH6M&quot;,cFPWv: 'b',cITimeS: '1770076026',cTplC:0,cTplV:5,cTplB: '0',fa:&quot;\/api\/users\/2?__cf_chl_f_tk=mgKTZUAEH.ioE2.tiW4sjSNYidj62GctbRDaIqsAtrQ-1770076026-1.0.1.1-oqNIFSnyERAhgtwySOjZSFbKO7VofA7bIuudZpIhH6M&quot;,md: 'vZThzQeyAQBpAeWxQwDWvLsmOc4XXjNyD8LQ1NP9nbU-1770076026-1.2.1.1-803TU2u0bshqF_NWfsvaYN37013Vm5YCmI3COAO0LFFFxAxWCIQXkAMpq2unSgMjdbt2WN4wfYGCzvkDGJBDpCJ82jIsqymGgO1U16k.Of1tMHMLo5UuAis6Az7t2WegrOTP2kxrF3bOszhx_oCdksEPvpcQubWHRcDZ0rErvghfAfVbqAMuvW3IuGVCwCgcwYVRpzFwzXj.vfYxZX1ClhIL21OX4hOgVxzLy70fKX7pdir9RZ5hkX0C155a8AoEVTygC7Vv22jjRHf2xJz.yR9Agy2Fv_nJip8SKQObE_HBW8HXjofhcvZlbRsWv2utFGwQ1E.okB2AadyERojbjYR3s.ct77zYmb309_8soD1fZuBIZXaiaPNaj14wWdwwLK_3MhJjeeAj8c0vKZiVLhH2.8sItk0pS5zV2UCCiL0lYNCU6_IMZDQRx6YDkXMZqwZmQdrSNrnTL8x6B4fuEN0S_3LtcBteFT1DaIDrP4F8CkDvs7DDT8Z4CDSpHPr2GganQekbnb.HTfJtvV5uZTsA_xGHoeice9chpQUfYlX06B707LkL2xcx__QKBBcin.6UcVvIJQiLpCSuZQX02lNg4f557gDOXlmFJNdw5yNEPkLdl_eKMdH4kWlN3mz_FXvQ8pMBKtMdj3ihwUjKOgOKA9gIyhQ3ajLou.aqLtUWmuGjMxGke0RnicTQn1W1wKGmOy_N5JaX7GX0YTIWVO.PrPOApYDUhUGK7peEW_dUtmJH6GmLYMg291vwA0_ONKhlSec2eJ4uzLEBXr9rOfcX3zVphLG18FCXfL9KjFJwo69cx.dU1a8uT55ikA.vtVnLTNQ95AQtFfrHUKie.QLh_zzCpVAODH8CtfLV3WMUaqYE_APJx7isxOXnx6er1qA2BewAI4P2Dlo3QoLDARdeWvDGOP1poeeborHkIEYqrG4s18m5j4o6javJb1KW',mdrd: '.K3.K7SjiYLGHkLqXsCYO9leNaPphyAP3N0brLEFYdg-1770076026-1.2.1.1-_mvaDOXJxBPtQzTT13DgDCAEDMty0UnmBzYpIOVtujwr5kvsTDc5spPHSMsDD48jyOrZ_0m3ec7kmzWa3v5NuE8lm_YVE9adOygVCZZ3kAMwiQuK8.9.Jx3au2iEWobjV73sWvT.8sAzP4NI2DqnHeOSpAKD3dMEUSe5GRX51OgbisdEiifF.ezd_5ItYKP.AwLMo3QlLchDDrE9Zg_CDF2h58uDloitB8Q65U78NA18rQ5SaLJpMra6nVgP6ELPxZPqpe__hvhGQASB51mAJ7WmknF3tD2_kMGQBxXYfXJQ7VF4XF6aWbfTXSY9iO3PtjoOyGXs1_vbdf3qGGMw2JHB9hB8OxVXB0e.aDhA3unGNvYbjWUzaRc91GLqg6Y18IcI44i9fI4.mDDdQvpwmRbdgi7iGrllJmdGCWIUhIY2JmqRPbiYnKnATVECS.fCwx06uODwC5Q2FrqvdsDSzBfuACvRhli.cczWIhk00tn6LXuY9acO9UhlO6aYXmr8s3Nqo9qwmYtznJsKfG_WGdxanWAS7_W6.8riVYlOIBPejHXafWU5sfw.fpGrZtaTnlcMYACzMaa2mkpQCh6XdTc7WkPJsJxATQYOINI53z177rL5_yty9jj9oLmN4Cl44YG0nvUybnUYRalR3KJ26QnzSTGK5HvskCDxn.KAgGFHeYHdtWIDNsFPP8EpJoNVQHApplMfY8lXrnGfGVmxNcdLi.3urm3G3VHE4hJoUoXil9bl2iCBKf9CCUC_AP2cGbDCgyJ.c0OFanOA4Tu.08zVA.WjJb.JLA7XZdkrYVzDb6J9nV.4JAf0PxhLFsbg5DJgm0jYvF5EZfTj0oZlfRyojoKG.OJUoNgbP7EGgkj0J6jL2uigxaiMXpMbTUcHZUuE5txgy_3xvm0uiwwERL8SR_2coIGPonXlEb.EIhyIOLvB1XUGf7bGCWcFBF8FRxYKkZicKsxkl6nAr5mxoIRCg0BLd3iErffzmKRocC8QlIB3GzHnXBLpxA0UuzHcRTEmWK7fh2Kk2bukooJrXblHNdSO5rFcpf5b_4b1uFTCuuka7aqle4Cz8YHtY16TLUeOB5pKAIlZ0N2ylJH3yisEzRLqKl7xDYC.yLKaCLINGolQNEKWAWdSMrCZUgd5y3s45_zd887hr5FbPyYEJ_csMFvoWK6VfUedc28fKxVZ_1QiCO2b.L_4idCamH6bip5IbvjAz25sdWLxioft1fB9KyB22WyUFrr3MVxLAVW5uTy95gQiyzVNTqxjTQLAsgyEGcLL..Yt3SUJ2458IB6fdVYIk5HsLlDPHzh_OCTTSz.hXm9U68x1yi81s68RwtN7h_6a_LX8CpaJXsoLrf25r9KnLdFS6jTEEvdTYv.2IuYXwnnydJL.y2KVs8H6i4W3MbudzrY_V43l2SlFZrUoM7M9F1EKG.KyOD9ZwwiU9eXIYrIxrbaM9N73W3Q8OSH_xNCxb8MwwNlFva8Vb_OViDogYBSwTgB9D0UnC8vw5_mDYN1frIVDDaC8rViZsGUaUGhH3ZN3yt6PyaKfGJFNUEjLY3926KDrfqxLRtpwbOSRtspMKtgkWJHhMoheucmwhdjXQxPhFv_EwBA28FsMN.Ja_PBcJsHKf8B1_emCyLsgDBjhsnfFyMp8dLn6gaY3LsOGYCGvnCd7z9F3zmeIQxT6m5Lot2oNKinguwGnqxcNBxA27OwR2xDzwGP4UUm24nra0bQyNiGBgBQjtUdl_HMgKwstrjfxFd6LeVDNU5iL_EcHFyCjfHUTbxvceMUhD7k5O7aXq31aR22OH5NxykGn7g5Eoojj1nlnp9oQ.KRA5LlWLBLV30s.9oxlP0fS1VLiL43Y1OCgRaFI84ql2hgNK3rDcODX_2AHE2W4sjBQg5ReW1OSKTewZu5XmpNFmbPKS7VNq4hn23RNBhzhp_JLsAftTfDtADvk59tUEgxvNzS9hBOzT9ZGZj0LDTlhkhx8QwnBmRr22rZSOB6A5IAI.5YLDlXHQuczZT8i8sbUvtv8oRpXBvyZNRI0dvi5Mj7jNQ_RQ.jLPbM7Qo2joP041pqmNdiFOoTBhwc28PduowpzE2tN6Jub3ICvyDFuIOfsOQkRyE2FVA5QgMvZnHA8lGTIlQDaqjIQwMNUEOPYRKXB7ygvCb0CfAshmSyHa5Myn69.Zay8JwL6eHTeoHcxmieTxIAM9YubnPP9c5PTmGGYLpQhnJK5fQn0mLH5hvIVyceg2mx9U5tJN8nSA1Lh8NuUE.wrcPrRH.YmuZwGGNKhNZgAawKSHWog5.Pmzm6_O6ju8_DsnU2hmrsJEKt69TEQiiOqVT_XxEvuifEm.8FuuOM7bcZ.Lhlr5fbKSVmWyUB9JwodaKkpprhIDUfA7mUi43zwZ4ioBHgo5j6BKo8nKdhMxAH0pEvnc311IpSX42htwAHx20uSB.FzvAxW7ZlaiV8uwE1xltdfPSC11UJWFI19SXsRUXY_WZpUH4jYIBPFqaAmqpxgFJ7tKDPj.kl8AVH_VCoFps99zL8dRZsdtCsmJfOX6GlbRdXvoYlprjeg0b2_0B.VfDYfobgnFjP3YMr12.DhTfEUBBvMgHyd2hwYccUmR9dr8JKP8opnQWoT8vpWUNMKr4wIRBE0mir8a4enm8zpTPKBo.I.usRKpYhoFU5pnZdZg4eEq7WbiDaoX39016gs02w3eHMiQkJxY4OgXbyDTKJ1lmZgktwmhBDkstqL0W8.8jke8CE9vX3PRDTK0i77bHcGt9xYX8RTAUf6AiafWNUpRitErisnyL.eHxI6_nM9pukpdpgGaJYHqr2GEl4SlCMNKZY2_vUIzXdipwviE5NuGd2rV1sdga2H1v.8Wf95ukxp5P.PkBMkyL95tlyfVLluRVMYGsqkvXFbYVm4viV9eTnd0A4VNy32otCE4WxQOF0cQeDggKhZjx0RlJ443Q',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=9c7d925adcf864e3';window._cf_chl_opt.cOgUHash = location.hash === '' &amp;&amp; location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' &amp;&amp; location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history &amp;&amp; window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,&quot;\/api\/users\/2?__cf_chl_rt_tk=mgKTZUAEH.ioE2.tiW4sjSNYidj62GctbRDaIqsAtrQ-1770076026-1.0.1.1-oqNIFSnyERAhgtwySOjZSFbKO7VofA7bIuudZpIhH6M&quot;+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+classpath:reqres/users.feature:36
+</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+          <div class="comment indention"># Paso 2: Consultar lista completa de usuarios</div>
+
+
+<div class="brief step-name-Given skipped">
+  <span class="keyword indention">Given</span>
+  <span class="name">path '/api/users'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And skipped">
+  <span class="keyword indention">And</span>
+  <span class="name">param per_page = 12</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-When skipped">
+  <span class="keyword indention">When</span>
+  <span class="name">method GET</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-Then skipped">
+  <span class="keyword indention">Then</span>
+  <span class="name">status 200</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And skipped">
+  <span class="keyword indention">And</span>
+  <span class="name">match response.data == '#array'</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+          <div class="comment indention"># Verificar que el usuario eliminado NO est&aacute; en la lista</div>
+
+
+<div class="brief step-name-* skipped">
+  <span class="keyword indention">*</span>
+  <span class="name">def userIds = $response.data[*].id</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-* skipped">
+  <span class="keyword indention">*</span>
+  <span class="name">match userIds !contains testData.deleteUserId</span>
+
+  <span class="lead-duration duration">0.000</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+  </div>
+</div>
+
+
+
+
+
+  </div>
+</div>
+
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-1 col-md-offset-10">
+      <i class="fa fa-chevron-circle-down fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('show')"></i>
+      <i class="fa fa-chevron-circle-up fa-2x collapsable-control"
+        onClick="javascript:$('#report .collapsable-details').collapse('hide')"></i>
+    </div>
+  </div>
+</div>
+
+<br/>
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>

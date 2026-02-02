@@ -14,7 +14,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-class PetStoreRunner {
+public class PetStoreRunner {
 
     @Test
     void testAll() {
@@ -39,7 +39,7 @@ class PetStoreRunner {
 
         Configuration config = new Configuration(
                 new File("target"),
-                "PetStore API Tests - QA Challenge"
+                "PetStore API Tests - QA Reto Tecnico"
         );
 
         ReportBuilder reportBuilder = new ReportBuilder(jsonPaths, config);

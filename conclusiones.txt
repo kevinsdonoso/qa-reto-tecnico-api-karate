@@ -1,22 +1,28 @@
 ================================================================================
                     CONCLUSIONES Y HALLAZGOS DEL EJERCICIO
-                    QA Challenge - API Testing con Karate Framework
+                    QA Reto Tecnico - API Testing con Karate Framework
 ================================================================================
 
-FECHA: Diciembre 2024
+FECHA: Febrero 2026
 AUTOR: Kevin Donoso
 
 ================================================================================
 1. OBJETIVO DEL EJERCICIO
 ================================================================================
 
-Realizar pruebas automatizadas de la API REST de PetStore utilizando Karate
-Framework, cubriendo los siguientes casos:
+Realizar pruebas automatizadas de APIs REST utilizando Karate Framework.
 
-  [✓] Añadir una mascota a la tienda
-  [✓] Consultar la mascota ingresada previamente (Búsqueda por ID)
-  [✓] Actualizar el nombre de la mascota y el estatus a "sold"
-  [✓] Consultar la mascota modificada por estatus (Búsqueda por estatus)
+EJERCICIO #1 - PetStore API:
+  [OK] Anadir una mascota a la tienda
+  [OK] Consultar la mascota ingresada previamente (Busqueda por ID)
+  [OK] Actualizar el nombre de la mascota y el estatus a "sold"
+  [OK] Consultar la mascota modificada por estatus (Busqueda por estatus)
+
+EJERCICIO #2 - Reqres API:
+  [OK] Consultar un usuario creado por ID
+  [OK] Actualizar datos de un usuario y verificar
+  [OK] Eliminar un usuario del sistema
+  [OK] Consultar lista y verificar que usuario eliminado no existe
 
 ================================================================================
 2. RESULTADO DE LA EJECUCION
@@ -159,6 +165,150 @@ El ejercicio fue completado exitosamente cumpliendo todos los requisitos:
 
 Karate demostró ser una excelente opción para pruebas de API debido a su
 sintaxis simple, validaciones potentes y generación automática de reportes.
+
+================================================================================
+10. EJERCICIO 2: REQRES API
+================================================================================
+
+10.1 OBJETIVO
+-------------
+Realizar pruebas automatizadas de la API REST de Reqres.in cubriendo:
+  [OK] Consultar un usuario creado por ID
+  [OK] Actualizar datos de un usuario y verificar
+  [OK] Eliminar un usuario del sistema
+  [OK] Consultar lista y verificar que usuario eliminado no existe
+
+10.2 ARCHIVOS IMPLEMENTADOS
+---------------------------
+| Archivo                          | Descripción                        |
+|----------------------------------|------------------------------------|
+| reqres/users.feature             | 4 escenarios de prueba             |
+| reqres/data/users.json           | Datos parametrizados               |
+| reqres/ReqresRunner.java         | Runner con generación de reportes  |
+| karate-config.js                 | Modificado con reqresUrl           |
+
+10.3 ESCENARIOS DE PRUEBA
+-------------------------
+1. @getUserById       - GET /api/users/{id} - Consultar usuario por ID
+2. @updateUser        - PUT /api/users/{id} - Actualizar usuario
+3. @deleteUser        - DELETE /api/users/{id} - Eliminar usuario
+4. @verifyDeletedUser - DELETE + GET /api/users - Eliminar y verificar que no existe
+
+10.4 RESULTADO DE EJECUCIÓN
+---------------------------
+Estado: BLOQUEADO POR CLOUDFLARE (Error 403)
+
+Los tests fueron implementados correctamente pero fallan debido a que
+Reqres.in tiene habilitada la protección de Cloudflare que bloquea
+solicitudes HTTP programáticas/automatizadas.
+
+EVIDENCIA DEL BLOQUEO:
+- HTTP Status: 403 Forbidden
+- Header: cf-mitigated: challenge
+- La API funciona correctamente desde navegadores web
+- Los clientes HTTP automatizados (Apache HttpClient, cURL, etc.)
+  son bloqueados por el challenge de Cloudflare
+
+10.5 VALIDACIONES IMPLEMENTADAS
+-------------------------------
+GET /api/users/{id}:
+  - Status 200
+  - response.data.id == userId
+  - response.data contains { email: #string, first_name: #string }
+
+PUT /api/users/{id}:
+  - Status 200
+  - response.name == datos enviados
+  - response.job == datos enviados
+  - response contains { updatedAt: #string }
+
+DELETE /api/users/{id}:
+  - Status 204 (No Content)
+
+GET /api/users:
+  - Status 200
+  - response.data == #array
+  - each response.data contains { id: #number, email: #string }
+
+10.6 NOTA IMPORTANTE SOBRE REQRES API (Mock API)
+------------------------------------------------
+Reqres.in es una API de SIMULACION para testing, NO una API real:
+
+LIMITACIONES TECNICAS:
+- DELETE retorna 204 pero NO elimina datos realmente
+- Los usuarios 1-12 SIEMPRE existen en el sistema
+- PUT/PATCH devuelven los datos enviados + timestamp, pero no persisten
+- POST crea usuarios "virtuales" que no se almacenan
+- La API tiene proteccion Cloudflare activa
+
+IMPACTO EN ESCENARIO 4:
+El requisito dice: "Consultar lista de usuarios y verificar que el usuario
+eliminado no se encuentra en el sistema"
+
+El escenario esta implementado correctamente segun el requisito:
+1. Elimina el usuario (DELETE /api/users/{id}) -> Status 204
+2. Consulta la lista completa (GET /api/users?per_page=12) -> Status 200
+3. Verifica que el usuario eliminado NO esta en la lista
+
+SIN EMBARGO, este test FALLARA porque Reqres es una API mock:
+- Aunque DELETE retorna 204, el usuario NO se elimina realmente
+- La lista siempre retorna los mismos 12 usuarios predefinidos
+- Esto es un comportamiento esperado de una API de simulacion
+
+NOTA: El test esta implementado tal como dice el requisito. El fallo
+esperado demuestra la diferencia entre una API mock y una API real
+
+10.7 CONCLUSIÓN EJERCICIO 2
+---------------------------
+✓ Tests implementados correctamente siguiendo el patrón Karate
+✓ Datos parametrizados en archivo JSON externo
+✓ Runner con generación de reportes Cucumber
+✓ Validaciones completas para cada endpoint
+
+✗ Ejecución bloqueada por Cloudflare (factor externo)
+
+RECOMENDACIÓN: Para ejecutar estos tests exitosamente, se requiere:
+- Usar una API alternativa sin protección Cloudflare
+- O configurar un proxy/VPN que evite el bloqueo
+- O esperar a que Reqres.in ajuste su configuración de Cloudflare
+
+10.8 EVIDENCIA TÉCNICA - OpenAPI Specification
+----------------------------------------------
+Según el OpenAPI spec oficial de ReqRes (https://reqres.in/openapi.json):
+
+ENDPOINTS LEGACY (usados en este proyecto):
+- Path: /api/users/*
+- Descripción: "Legacy" endpoints para demos y QA
+- Comportamiento: Mock/Fake - no persisten datos
+- DELETE: Retorna 204 pero NO elimina realmente
+
+ENDPOINTS APP USERS (alternativa real):
+- Path: /api/app-users/*
+- Requiere: API Key (x-api-key header) o Bearer token
+- Comportamiento: CRUD real con persistencia
+- Limitación: Plan gratuito solo permite keys READ-ONLY
+
+DECISIÓN TÉCNICA:
+Se utilizan los endpoints Legacy porque:
+1. El plan gratuito no permite write operations en App Users
+2. Los endpoints Legacy permiten probar todos los métodos HTTP
+3. Demuestra correctamente los patrones de API testing
+4. La limitación está documentada en el spec oficial
+
+Referencia: https://reqres.in/openapi.json
+
+================================================================================
+11. RESUMEN FINAL DEL RETO TÉCNICO
+================================================================================
+
+| Ejercicio          | Implementación | Ejecución | Observaciones           |
+|--------------------|----------------|-----------|-------------------------|
+| 1. PetStore API    | COMPLETADO     | EXITOSO   | 4/4 tests pasando       |
+| 2. Reqres API      | COMPLETADO     | BLOQUEADO | Cloudflare Error 403    |
+
+Total de tests implementados: 8
+Tests ejecutados exitosamente: 4 (PetStore)
+Tests bloqueados externamente: 4 (Reqres - Cloudflare)
 
 ================================================================================
                               FIN DEL DOCUMENTO

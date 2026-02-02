@@ -48,32 +48,32 @@ $(document).ready(function() {
 $(document).ready(function() {
 
     var chartData = {
-        labels:  [ "@addPet",  "@getPetById",  "@getPetByStatus",  "@updatePet", ] ,
+        labels:  [ "@deleteUser",  "@getUserById",  "@positive",  "@reqres",  "@updateUser",  "@verifyDeletedUser", ] ,
         datasets: [
             {
                 label: "Passed",
                 backgroundColor: "#92DD96",
-                data:  [ 100.00,  100.00,  100.00,  100.00, ] 
+                data:  [ 66.67,  40.00,  36.00,  36.00,  42.86,  20.00, ] 
             },
             {
                 label: "Failed",
                 backgroundColor: "#F2928C",
-                data:  [ 0.00,  0.00,  0.00,  0.00, ] 
+                data:  [ 33.33,  20.00,  16.00,  16.00,  14.29,  10.00, ] 
             },
             {
                 label: "Skipped",
                 backgroundColor: "#8AF",
-                data:  [ 0.00,  0.00,  0.00,  0.00, ] 
+                data:  [ 0.00,  40.00,  48.00,  48.00,  42.86,  70.00, ] 
             },
             {
                 label: "Pending",
                 backgroundColor: "#F5F28F",
-                data:  [ 0.00,  0.00,  0.00,  0.00, ] 
+                data:  [ 0.00,  0.00,  0.00,  0.00,  0.00,  0.00, ] 
             },
             {
                 label: "Undefined",
                 backgroundColor: "#F5B975",
-                data:  [ 0.00,  0.00,  0.00,  0.00, ] 
+                data:  [ 0.00,  0.00,  0.00,  0.00,  0.00,  0.00, ] 
             }
         ]
     };
@@ -132,8 +132,8 @@ $(document).ready(function() {
   </thead>
   <tbody>
     <tr class="info">
-      <td>PetStore API Tests - QA Challenge</td>
-      <td>28 Dec 2025, 22:26</td>
+      <td>Reqres API Tests - QA Reto Tecnico</td>
+      <td>02 Feb 2026, 18:47</td>
     </tr>
   </tbody>
 </table>
@@ -195,105 +195,139 @@ $(document).ready(function() {
 
   <tbody>
       <tr>
-        <td class="tagname"><a href="report-tag_1690616061.html">@addPet</a></td>
+        <td class="tagname"><a href="report-tag_576374869.html">@deleteUser</a></td>
 
-        <td      class="passed"    >8</td>
+        <td      class="passed"    >2</td>
+        <td      class="failed"    >1</td>
         <td >0</td>
         <td >0</td>
         <td >0</td>
-        <td >0</td>
-        <td class="total">8</td>
+        <td class="total">3</td>
 
-        <td  class="passed"    >1</td>
         <td >0</td>
+        <td  class="failed"    >1</td>
         <td class="total">1</td>
 
-        <td class="duration" data-value="1661949000">1.661</td>
-        <td class="passed">Passed</td>
+        <td class="duration" data-value="595402600">0.595</td>
+        <td class="failed">Failed</td>
       </tr>
       <tr>
-        <td class="tagname"><a href="report-tag_3465528730.html">@getPetById</a></td>
+        <td class="tagname"><a href="report-tag_3629740914.html">@getUserById</a></td>
 
-        <td      class="passed"    >10</td>
+        <td      class="passed"    >2</td>
+        <td      class="failed"    >1</td>
+        <td     class="skipped"   >2</td>
         <td >0</td>
         <td >0</td>
-        <td >0</td>
-        <td >0</td>
-        <td class="total">10</td>
+        <td class="total">5</td>
 
-        <td  class="passed"    >1</td>
         <td >0</td>
+        <td  class="failed"    >1</td>
         <td class="total">1</td>
 
-        <td class="duration" data-value="811790000">0.811</td>
-        <td class="passed">Passed</td>
+        <td class="duration" data-value="567589200">0.567</td>
+        <td class="failed">Failed</td>
       </tr>
       <tr>
-        <td class="tagname"><a href="report-tag_3788327025.html">@getPetByStatus</a></td>
+        <td class="tagname"><a href="report-tag_3182320184.html">@positive</a></td>
 
-        <td      class="passed"    >7</td>
+        <td      class="passed"    >9</td>
+        <td      class="failed"    >4</td>
+        <td     class="skipped"   >12</td>
         <td >0</td>
         <td >0</td>
+        <td class="total">25</td>
+
+        <td >0</td>
+        <td  class="failed"    >4</td>
+        <td class="total">4</td>
+
+        <td class="duration" data-value="2320355500">2.320</td>
+        <td class="failed">Failed</td>
+      </tr>
+      <tr>
+        <td class="tagname"><a href="report-tag_2178655105.html">@reqres</a></td>
+
+        <td      class="passed"    >9</td>
+        <td      class="failed"    >4</td>
+        <td     class="skipped"   >12</td>
+        <td >0</td>
+        <td >0</td>
+        <td class="total">25</td>
+
+        <td >0</td>
+        <td  class="failed"    >4</td>
+        <td class="total">4</td>
+
+        <td class="duration" data-value="2320355500">2.320</td>
+        <td class="failed">Failed</td>
+      </tr>
+      <tr>
+        <td class="tagname"><a href="report-tag_2810821747.html">@updateUser</a></td>
+
+        <td      class="passed"    >3</td>
+        <td      class="failed"    >1</td>
+        <td     class="skipped"   >3</td>
         <td >0</td>
         <td >0</td>
         <td class="total">7</td>
 
-        <td  class="passed"    >1</td>
         <td >0</td>
+        <td  class="failed"    >1</td>
         <td class="total">1</td>
 
-        <td class="duration" data-value="406717700">0.406</td>
-        <td class="passed">Passed</td>
+        <td class="duration" data-value="596882900">0.596</td>
+        <td class="failed">Failed</td>
       </tr>
       <tr>
-        <td class="tagname"><a href="report-tag_506308437.html">@updatePet</a></td>
+        <td class="tagname"><a href="report-tag_1156492554.html">@verifyDeletedUser</a></td>
 
-        <td      class="passed"    >11</td>
+        <td      class="passed"    >2</td>
+        <td      class="failed"    >1</td>
+        <td     class="skipped"   >7</td>
         <td >0</td>
         <td >0</td>
-        <td >0</td>
-        <td >0</td>
-        <td class="total">11</td>
+        <td class="total">10</td>
 
-        <td  class="passed"    >1</td>
         <td >0</td>
+        <td  class="failed"    >1</td>
         <td class="total">1</td>
 
-        <td class="duration" data-value="780311700">0.780</td>
-        <td class="passed">Passed</td>
+        <td class="duration" data-value="560480800">0.560</td>
+        <td class="failed">Failed</td>
       </tr>
   </tbody>
 
   <tfoot class="total">
     <tr>
       <td></td>
+      <td>27</td>
+      <td>12</td>
       <td>36</td>
       <td>0</td>
       <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>36</td>
+      <td>75</td>
 
-      <td>4</td>
       <td>0</td>
-      <td>4</td>
+      <td>12</td>
+      <td>12</td>
 
-      <td class="duration">3.660</td>
-      <td>4</td>
+      <td class="duration">6.961</td>
+      <td>6</td>
     </tr>
     <tr>
       <td></td>
-      <td>100.00%</td>
-      <td>0.00%</td>
-      <td>0.00%</td>
+      <td>36.00%</td>
+      <td>16.00%</td>
+      <td>48.00%</td>
       <td>0.00%</td>
       <td>0.00%</td>
       <td></td>
-      <td>100.00%</td>
       <td>0.00%</td>
-      <td></td>
-      <td></td>
       <td>100.00%</td>
+      <td></td>
+      <td></td>
+      <td>0.00%</td>
     </tr>
   </tfoot>
 </table>

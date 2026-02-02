@@ -1,5 +1,4 @@
 {
-  "petId": 12345,
   "petName": "Firulais",
   "petNameUpdated": "Firulais Updated",
   "statusAvailable": "available",
@@ -12,5 +11,7 @@
   "tag": {
     "id": 1,
     "name": "friendly"
-  }
+  },
+  "invalidPetId": 999999999,
+  "invalidStatus": "invalid_status"
 }

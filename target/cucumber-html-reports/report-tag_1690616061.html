@@ -73,8 +73,8 @@ $(document).ready(function() {
   </thead>
   <tbody>
     <tr class="info">
-      <td>PetStore API Tests - QA Challenge</td>
-      <td>28 Dec 2025, 22:26</td>
+      <td>PetStore API Tests - QA Reto Tecnico</td>
+      <td>02 Feb 2026, 18:47</td>
     </tr>
   </tbody>
 </table>
@@ -127,18 +127,18 @@ $(document).ready(function() {
         <tbody>
         <tr>
           <td class="tagname">@addPet</td>
-          <td      class="passed"    >8</td>
+          <td      class="passed"    >9</td>
           <td >0</td>
           <td >0</td>
           <td >0</td>
           <td >0</td>
-          <td class="total">8</td>
+          <td class="total">9</td>
 
           <td  class="passed"    >1</td>
           <td >0</td>
           <td class="total">1</td>
 
-          <td class="duration" data-value="1661949000">1.661</td>
+          <td class="duration" data-value="1488203900">1.488</td>
           <td class="passed">Passed</td>
         </tr>
         </tbody>
@@ -177,11 +177,14 @@ $(document).ready(function() {
 
 <div class="tags indention">
     <b>Tags:</b>
+       <a href="report-tag_2209651581.html">@crud</a>
+       <a href="report-tag_2935087969.html">@petstore</a>
        <a href="report-tag_1690616061.html">@addPet</a>
+       <a href="report-tag_3182320184.html">@positive</a>
 </div>
 
 
-  <span class="lead-duration duration">1.661</span>
+  <span class="lead-duration duration">1.488</span>
 
 
   <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-1">
@@ -251,7 +254,7 @@ $(document).ready(function() {
   <span class="keyword indention">And</span>
   <span class="name">request</span>
 
-  <span class="lead-duration duration">0.009</span>
+  <span class="lead-duration duration">0.004</span>
 
 </div>
 
@@ -270,7 +273,7 @@ $(document).ready(function() {
       </div>
       <div id="msg-3" class="collapse collapsable-details">
         <pre>{
-  &quot;id&quot;: #(testData.petId),
+  &quot;id&quot;: #(petId),
   &quot;name&quot;: #(testData.petName),
   &quot;status&quot;: #(testData.statusAvailable),
   &quot;category&quot;: #(testData.category),
@@ -295,7 +298,7 @@ $(document).ready(function() {
   <span class="keyword indention">When</span>
   <span class="name">method POST</span>
 
-  <span class="lead-duration duration">1.612</span>
+  <span class="lead-duration duration">1.466</span>
 
 </div>
 
@@ -313,19 +316,19 @@ $(document).ready(function() {
           <a>Doc string</a>
       </div>
       <div id="msg-4" class="collapse collapsable-details">
-        <pre>22:26:06.079 request:
+        <pre>18:47:07.983 request:
 1 &gt; POST https://petstore.swagger.io/v2/pet
 1 &gt; Content-Type: application/json; charset=UTF-8
-1 &gt; Content-Length: 168
+1 &gt; Content-Length: 172
 1 &gt; Host: petstore.swagger.io
 1 &gt; Connection: Keep-Alive
 1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 &gt; Accept-Encoding: gzip,deflate
-{&quot;id&quot;:12345,&quot;name&quot;:&quot;Firulais&quot;,&quot;status&quot;:&quot;available&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Dogs&quot;},&quot;photoUrls&quot;:[&quot;https:\/\/example.com\/dog.jpg&quot;],&quot;tags&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;friendly&quot;}]}
+{&quot;id&quot;:537872466,&quot;name&quot;:&quot;Firulais&quot;,&quot;status&quot;:&quot;available&quot;,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Dogs&quot;},&quot;photoUrls&quot;:[&quot;https:\/\/example.com\/dog.jpg&quot;],&quot;tags&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;friendly&quot;}]}
 
-22:26:07.156 response time in milliseconds: 1075
+18:47:09.201 response time in milliseconds: 1212
 1 &lt; 200
-1 &lt; Date: Mon, 29 Dec 2025 03:26:00 GMT
+1 &lt; Date: Mon, 02 Feb 2026 23:46:55 GMT
 1 &lt; Content-Type: application/json
 1 &lt; Transfer-Encoding: chunked
 1 &lt; Connection: keep-alive
@@ -333,7 +336,7 @@ $(document).ready(function() {
 1 &lt; Access-Control-Allow-Methods: GET, POST, DELETE, PUT
 1 &lt; Access-Control-Allow-Headers: Content-Type, api_key, Authorization
 1 &lt; Server: Jetty(9.2.9.v20150224)
-{&quot;id&quot;:12345,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Dogs&quot;},&quot;name&quot;:&quot;Firulais&quot;,&quot;photoUrls&quot;:[&quot;https://example.com/dog.jpg&quot;],&quot;tags&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;friendly&quot;}],&quot;status&quot;:&quot;available&quot;}
+{&quot;id&quot;:537872466,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Dogs&quot;},&quot;name&quot;:&quot;Firulais&quot;,&quot;photoUrls&quot;:[&quot;https://example.com/dog.jpg&quot;],&quot;tags&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;friendly&quot;}],&quot;status&quot;:&quot;available&quot;}
 
 </pre>
       </div>
@@ -379,9 +382,9 @@ $(document).ready(function() {
 
 <div class="brief step-name-And passed">
   <span class="keyword indention">And</span>
-  <span class="name">match response.id == testData.petId</span>
+  <span class="name">match response.id == petId</span>
 
-  <span class="lead-duration duration">0.017</span>
+  <span class="lead-duration duration">0.010</span>
 
 </div>
 
@@ -456,13 +459,14 @@ $(document).ready(function() {
 
       </div>
       <div class="step">
+          <div class="comment indention"># Validaci&oacute;n de esquema JSON</div>
 
 
 <div class="brief step-name-And passed">
   <span class="keyword indention">And</span>
-  <span class="name">print 'Mascota creada exitosamente:', response</span>
+  <span class="name">match response ==</span>
 
-  <span class="lead-duration duration">0.017</span>
+  <span class="lead-duration duration">0.000</span>
 
 </div>
 
@@ -480,8 +484,52 @@ $(document).ready(function() {
           <a>Doc string</a>
       </div>
       <div id="msg-5" class="collapse collapsable-details">
-        <pre>22:26:07.181 [print] Mascota creada exitosamente: {
-  &quot;id&quot;: 12345,
+        <pre>{
+  id: '#number',
+  name: '#string',
+  status: '#string',
+  category: { id: '#number', name: '#string' },
+  photoUrls: '#array',
+  tags: '#array'
+}</pre>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">print 'Mascota creada exitosamente:', response</span>
+
+  <span class="lead-duration duration">0.003</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+  <div class="inner-level">
+    <div class="docstring indention">
+      <div data-toggle="collapse" class="collapsable-control" data-target="#msg-6">
+          <a>Doc string</a>
+      </div>
+      <div id="msg-6" class="collapse collapsable-details">
+        <pre>18:47:09.219 [print] Mascota creada exitosamente: {
+  &quot;id&quot;: 537872466,
   &quot;category&quot;: {
     &quot;id&quot;: 1,
     &quot;name&quot;: &quot;Dogs&quot;

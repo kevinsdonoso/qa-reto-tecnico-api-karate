@@ -7,17 +7,16 @@ function fn() {
     }
 
     var baseUrl = 'https://petstore.swagger.io/v2';
+    var reqresUrl = 'https://reqres.in';
 
     var config = {
         env: env,
-        baseUrl: baseUrl
+        baseUrl: baseUrl,
+        reqresUrl: reqresUrl
     };
 
-    if (env == 'dev') {
-        // configuración para ambiente dev
-    } else if (env == 'qa') {
-        // configuración para ambiente qa
-    }
+    // Configuracion por ambiente - se pueden agregar URLs y credenciales especificas
+    // Ejemplo: if (env == 'qa') { baseUrl = 'https://qa.petstore.example.com/v2'; }
 
     return config;
 }

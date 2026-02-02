@@ -73,8 +73,8 @@ $(document).ready(function() {
   </thead>
   <tbody>
     <tr class="info">
-      <td>PetStore API Tests - QA Challenge</td>
-      <td>28 Dec 2025, 22:26</td>
+      <td>PetStore API Tests - QA Reto Tecnico</td>
+      <td>02 Feb 2026, 18:47</td>
     </tr>
   </tbody>
 </table>
@@ -127,18 +127,18 @@ $(document).ready(function() {
         <tbody>
         <tr>
           <td class="tagname">@getPetById</td>
-          <td      class="passed"    >10</td>
+          <td      class="passed"    >11</td>
           <td >0</td>
           <td >0</td>
           <td >0</td>
           <td >0</td>
-          <td class="total">10</td>
+          <td class="total">11</td>
 
           <td  class="passed"    >1</td>
           <td >0</td>
           <td class="total">1</td>
 
-          <td class="duration" data-value="811790000">0.811</td>
+          <td class="duration" data-value="572568800">0.572</td>
           <td class="passed">Passed</td>
         </tr>
         </tbody>
@@ -177,11 +177,14 @@ $(document).ready(function() {
 
 <div class="tags indention">
     <b>Tags:</b>
+       <a href="report-tag_2209651581.html">@crud</a>
+       <a href="report-tag_2935087969.html">@petstore</a>
        <a href="report-tag_3465528730.html">@getPetById</a>
+       <a href="report-tag_3182320184.html">@positive</a>
 </div>
 
 
-  <span class="lead-duration duration">0.811</span>
+  <span class="lead-duration duration">0.572</span>
 
 
   <span data-toggle="collapse" class=" collapsed  collapsable-control" data-target="#element-1">
@@ -250,9 +253,9 @@ $(document).ready(function() {
 
 <div class="brief step-name-And passed">
   <span class="keyword indention">And</span>
-  <span class="name">request { &quot;id&quot;: #(testData.petId), &quot;name&quot;: #(testData.petName), &quot;status&quot;: #(testData.statusAvailable), &quot;photoUrls&quot;: [] }</span>
+  <span class="name">request { &quot;id&quot;: #(petId), &quot;name&quot;: #(testData.petName), &quot;status&quot;: #(testData.statusAvailable), &quot;photoUrls&quot;: [] }</span>
 
-  <span class="lead-duration duration">0.000</span>
+  <span class="lead-duration duration">0.001</span>
 
 </div>
 
@@ -279,7 +282,7 @@ $(document).ready(function() {
   <span class="keyword indention">When</span>
   <span class="name">method POST</span>
 
-  <span class="lead-duration duration">0.385</span>
+  <span class="lead-duration duration">0.284</span>
 
 </div>
 
@@ -297,19 +300,19 @@ $(document).ready(function() {
           <a>Doc string</a>
       </div>
       <div id="msg-3" class="collapse collapsable-details">
-        <pre>22:26:07.212 request:
+        <pre>18:47:09.234 request:
 1 &gt; POST https://petstore.swagger.io/v2/pet
 1 &gt; Content-Type: application/json; charset=UTF-8
-1 &gt; Content-Length: 66
+1 &gt; Content-Length: 70
 1 &gt; Host: petstore.swagger.io
 1 &gt; Connection: Keep-Alive
 1 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 1 &gt; Accept-Encoding: gzip,deflate
-{&quot;id&quot;:12345,&quot;name&quot;:&quot;Firulais&quot;,&quot;status&quot;:&quot;available&quot;,&quot;photoUrls&quot;:[]}
+{&quot;id&quot;:138671400,&quot;name&quot;:&quot;Firulais&quot;,&quot;status&quot;:&quot;available&quot;,&quot;photoUrls&quot;:[]}
 
-22:26:07.597 response time in milliseconds: 376
+18:47:09.514 response time in milliseconds: 278
 1 &lt; 200
-1 &lt; Date: Mon, 29 Dec 2025 03:26:00 GMT
+1 &lt; Date: Mon, 02 Feb 2026 23:46:56 GMT
 1 &lt; Content-Type: application/json
 1 &lt; Transfer-Encoding: chunked
 1 &lt; Connection: keep-alive
@@ -317,7 +320,7 @@ $(document).ready(function() {
 1 &lt; Access-Control-Allow-Methods: GET, POST, DELETE, PUT
 1 &lt; Access-Control-Allow-Headers: Content-Type, api_key, Authorization
 1 &lt; Server: Jetty(9.2.9.v20150224)
-{&quot;id&quot;:12345,&quot;name&quot;:&quot;Firulais&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;available&quot;}
+{&quot;id&quot;:138671400,&quot;name&quot;:&quot;Firulais&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;available&quot;}
 
 </pre>
       </div>
@@ -364,9 +367,9 @@ $(document).ready(function() {
 
 <div class="brief step-name-Given passed">
   <span class="keyword indention">Given</span>
-  <span class="name">path '/pet', testData.petId</span>
+  <span class="name">path '/pet', petId</span>
 
-  <span class="lead-duration duration">0.064</span>
+  <span class="lead-duration duration">0.009</span>
 
 </div>
 
@@ -393,7 +396,7 @@ $(document).ready(function() {
   <span class="keyword indention">When</span>
   <span class="name">method GET</span>
 
-  <span class="lead-duration duration">0.357</span>
+  <span class="lead-duration duration">0.273</span>
 
 </div>
 
@@ -411,17 +414,17 @@ $(document).ready(function() {
           <a>Doc string</a>
       </div>
       <div id="msg-4" class="collapse collapsable-details">
-        <pre>22:26:07.669 request:
-2 &gt; GET https://petstore.swagger.io/v2/pet/12345
+        <pre>18:47:09.528 request:
+2 &gt; GET https://petstore.swagger.io/v2/pet/138671400
 2 &gt; Host: petstore.swagger.io
 2 &gt; Connection: Keep-Alive
 2 &gt; User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.12)
 2 &gt; Accept-Encoding: gzip,deflate
 
 
-22:26:08.020 response time in milliseconds: 351
+18:47:09.800 response time in milliseconds: 271
 2 &lt; 200
-2 &lt; Date: Mon, 29 Dec 2025 03:26:00 GMT
+2 &lt; Date: Mon, 02 Feb 2026 23:46:56 GMT
 2 &lt; Content-Type: application/json
 2 &lt; Transfer-Encoding: chunked
 2 &lt; Connection: keep-alive
@@ -429,7 +432,7 @@ $(document).ready(function() {
 2 &lt; Access-Control-Allow-Methods: GET, POST, DELETE, PUT
 2 &lt; Access-Control-Allow-Headers: Content-Type, api_key, Authorization
 2 &lt; Server: Jetty(9.2.9.v20150224)
-{&quot;id&quot;:12345,&quot;name&quot;:&quot;Firulais&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;available&quot;}
+{&quot;id&quot;:138671400,&quot;name&quot;:&quot;Firulais&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;available&quot;}
 
 </pre>
       </div>
@@ -475,7 +478,7 @@ $(document).ready(function() {
 
 <div class="brief step-name-And passed">
   <span class="keyword indention">And</span>
-  <span class="name">match response.id == testData.petId</span>
+  <span class="name">match response.id == petId</span>
 
   <span class="lead-duration duration">0.000</span>
 
@@ -503,6 +506,34 @@ $(document).ready(function() {
 <div class="brief step-name-And passed">
   <span class="keyword indention">And</span>
   <span class="name">match response.name == testData.petName</span>
+
+  <span class="lead-duration duration">0.001</span>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+      <div class="step">
+          <div class="comment indention"># Validaci&oacute;n de esquema JSON</div>
+
+
+<div class="brief step-name-And passed">
+  <span class="keyword indention">And</span>
+  <span class="name">match response contains { id: '#number', name: '#string', status: '#string' }</span>
 
   <span class="lead-duration duration">0.000</span>
 
@@ -549,8 +580,8 @@ $(document).ready(function() {
           <a>Doc string</a>
       </div>
       <div id="msg-5" class="collapse collapsable-details">
-        <pre>22:26:08.026 [print] Mascota encontrada por ID: {
-  &quot;id&quot;: 12345,
+        <pre>18:47:09.805 [print] Mascota encontrada por ID: {
+  &quot;id&quot;: 138671400,
   &quot;name&quot;: &quot;Firulais&quot;,
   &quot;photoUrls&quot;: [
   ],
